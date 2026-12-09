@@ -1,9 +1,11 @@
 # Flight and Data Processing
 
 !!! abstract "Key Takeaways"
-    - Turn-in point 2 of 4, due **one week after your group flies**: Thu Nov 19 if you fly Nov 12,
-      Thu Nov 26 if you fly Nov 19. Worth **5%** of your course grade, the largest piece of the
+    - Turn-in point 2 of 4, due **one week after your group flies**, at 11:59 PM on the same
+      weekday as your lab. Worth **5%** of your course grade (50 points), the largest piece of the
       project.
+    - **Give the drone's SD card back to a TA.** A group that does not return it gets **0** on this
+      whole turn-in, whatever else it turns in.
     - Most of the points are for **output**: processed products uploaded and raw data shared.
     - Be at **EB B122** by the start of your trip. The trip leaves on time, with or without you.
     - Have your permissions in hand before flight day. If you need LAANC, work it out with a TA
@@ -13,8 +15,8 @@
 
 ## Part 1 — Flight day
 
-Each lab runs **two trips**: 8:00–8:50 and 9:00–9:50. Sign up for one on the [flight sign-up sheet](https://docs.google.com/spreadsheets/d/1-hEvm97lUHL3hY51JkCKc-cPAqJRwi-Ihlb1KQrEZ54/edit?usp=sharing). You have
-**50 minutes** to leave EB B122, fly, and get back.
+Your group flies **during its own lab time** in Week 12 or Week 13, on the drone you signed up for
+on the sheet the TAs post on Canvas. You have **50 minutes** to leave EB B122, fly, and get back.
 
 ### Before flight day
 
@@ -35,7 +37,14 @@ Each lab runs **two trips**: 8:00–8:50 and 9:00–9:50. Sign up for one on the
 4. Fly the mission. Hold your roles.
 5. Take any extra photos or ground measurements you planned.
 6. Run the [Post-Flight Checklist](../class_resources/flight_check_list/post_flight/post_general.md)
-   and head back. The next trip needs the drone.
+   and head back to EB B122.
+7. **Copy your photos off the SD card, then give the card back to a TA.** Do it at EB B122 before
+   you leave, or on a lab computer with a TA the same week. The card belongs in the drone kit; the
+   next group needs it.
+
+!!! danger "No SD card back, no credit"
+    The SD card must be back with a TA **before this turn-in is due**. If it is not, the group gets
+    **0 out of 50** for Flight and Data Processing, even if everything else is turned in.
 
 !!! warning "Write it down at the time"
     If you changed altitude, re-flew a line, waited out wind, or swapped a battery mid-mission, note
@@ -53,7 +62,7 @@ Each lab runs **two trips**: 8:00–8:50 and 9:00–9:50. Sign up for one on the
 ## Part 2 — Processing
 
 Process your photos in [Bentley iTwin Capture Modeler](../software/bentley_itwin.md), as in the
-[Week 8 lab — Data Processing](../labs/5_data_processing.md). Start the same week you fly; processing
+[Week 9 lab — Data Processing](../labs/5_data_processing.md). Start the same week you fly; processing
 can take hours and the lab machines are shared. If you flew the Autel thermal drone, make your
 temperature map with the [Thermal Quick Mosaic](../software/thermal_quick_mosaic.md), which the
 instructor can also make for your group; [Thermal Mosaic in iTwin](../software/thermal_itwin.md)
@@ -86,17 +95,24 @@ Note what you find. These go in the Limitations section of your memo.
 
 ## Turning it in
 
-**Learning Suite**, one submission per group:
+**Canvas**, one submission per group:
 
-1. Your **flight record**, as a PDF.
-2. Your **proof of permission**: a screenshot of the LAANC approval, an email from the property
-   owner, or one sentence saying why none was needed.
-3. **Processed images:** a screenshot of each product with the whole site in view, a screenshot of
-   your measurement or observation, and a sentence or two on any problems you found.
+- [ ] Your **flight record**, as a PDF (everything in [Flight record](#flight-record) above).
+- [ ] Your **proof of permission**: a screenshot of the LAANC approval, an email from the property
+      owner, or one sentence saying why none was needed.
+- [ ] **Processed products:** a screenshot of each product (at least two) with the whole site in
+      view.
+- [ ] **Your measurement or observation:** a screenshot, with the number and its units.
+- [ ] **Problems found:** a sentence or two from [Check the result](#check-the-result-before-you-use-it).
 
-**Raw data**, in the class shared folder (the TAs post the link on Teams):
+**Raw data**, in the class shared folder (the link is on Canvas):
 
-- A folder named for your project, holding **all the original photos** from the flight, unedited.
+- [ ] A folder named for your project, holding **all the original photos** from the flight,
+      unedited.
+
+**SD card:**
+
+- [ ] Handed back to a TA before the due date.
 
 ---
 
@@ -104,6 +120,9 @@ Note what you find. These go in the Limitations section of your memo.
 
 **50 points total.** Both partners get the same score, except attendance, which is scored per
 student.
+
+**SD card gate:** if the drone's SD card is not back with a TA by the due date, the whole turn-in
+scores **0**, before any of the rows below are counted.
 
 | Criterion | Points | Full credit | Partial credit | No credit |
 |---|---:|---|---|---|

@@ -164,12 +164,12 @@ Lab A's work is due **Tue Jan 19 at 11:59 PM**; Labs B and C's work is due **Thu
 | [TRUST Certificate](../gen_reading/trust_certificate.md) | **Sat Jan 9, 11:59 PM** |
 | Syllabus quiz | **Wed Jan 13, 11:59 PM** (the university add/drop deadline) |
 | Bentley student account | **Tue Mar 2, 11:59 PM**, one week after the Feb 23 software lecture. **Lab A: create it before your lab at 9:00 AM that morning**, because that lab uses it |
-| Final project partner and flight week | Chosen in the proposal lab (Mar 16 or 18); no separate deadline |
-| [Project proposal](../final_project/proposal.md) | One week after your proposal lab: Lab A **Tue Mar 23**, Labs B and C **Thu Mar 25**, 11:59 PM. Your plan is checked in the lab; this is the formal write-up |
+| Final project partner | Chosen at the project introduction, **Tue Mar 9**; no separate deadline |
+| [Project proposal](../final_project/proposal.md) | **Before your proposal lab starts**: Lab A **Tue Mar 16, 9:00 AM**; Labs B and C **Thu Mar 18, 8:00 AM**. TAs review it with you in the lab; any fixes are due before your flight |
 | [Flight and data processing](../final_project/flight_and_data_processing.md) | One week after your group's flight, 11:59 PM |
 | [Presentation slides](../final_project/presentation.md) | **Before your lab starts** on presentation day: Lab A **Tue Apr 6, 9:00 AM**; Labs B and C **Thu Apr 8, 8:00 AM** |
 | [Final technical memo](../final_project/report.md) | **Wed Apr 14, 11:59 PM** (last day of classes) |
-| Part 107 practice test (your final) | Opens **Thu Mar 11**, closes **Wed Apr 21, 11:59 PM** (last day of finals) |
+| Part 107 practice test (your final) | Opens **Thu Mar 18**, closes **Wed Apr 21, 11:59 PM** (last day of finals) |
 
 The week-by-week dates are on the [class schedule](schedule_winter_2027.md).
 
@@ -383,16 +383,16 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 * LiDAR, thermal, and multispectral sensors
 * Rock Canyon, Part 3: data-processing lab (CB 308)
 
-### Week 10 — Part 107 Exam Preparation
+### Week 10 — Final Project Introduction
+
+* Final project introduction and group formation
+* Flying lab
+
+### Week 11 — Part 107 Exam Preparation
 
 * FAA Part 107 exam review
 * Part 107 practice test opens
-* Flying lab
-
-### Week 11 — Final Project Planning
-
-* Final project introduction
-* Group formation and proposal lab
+* Proposal lab: TAs review each group's proposal
 
 ### Week 12 — Project Flights
 

@@ -76,7 +76,8 @@ for the due date.
 TRUST covers the recreational-style flying you do in this class. **Part 107** is the separate, harder
 certificate you need to fly for work, earned by passing an FAA knowledge test at a testing center.
 [FAA Part 107 Overview](../part_107_license/faa_exam_planning_and_overview.md) introduces the rules
-in [Week 3](../weeks/week_03.md), and [Week 9](../weeks/week_09.md) is exam preparation.
+in Week 3, and the Week 11 lecture is exam preparation; see the
+[class schedule](../class_resources/schedule_winter_2027.md).
 
 ---
 

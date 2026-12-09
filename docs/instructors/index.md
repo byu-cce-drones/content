@@ -29,22 +29,19 @@ Three pages follow this one:
 
 ## How the site is organized
 
-The nav is grouped by course week (`docs/weeks/week_01.md` through `week_15.md`), matching the
-Tuesday-lecture / Thursday-lab rhythm on the syllabus. Each week has a **"This Week" page** listed
-first — it says what the week covers, what to read before Tuesday, and what the lab is, then links
-to the full pages. The full readings and labs live in their own folders
+Since 2026-12-09 the nav groups pages by what they are (Readings, Labs, Part 107, Software,
+Final Project, Flight Checklists), each in course order. The week-by-week order lives in one place,
+the semester's schedule page (`class_resources/schedule_winter_2027.md`), and Canvas has one module
+per week linking the same pages. The old "This Week" pages (`docs/weeks/`) were retired so week
+numbers are not repeated across the site. The full readings and labs live in their own folders
 (`docs/gen_reading/`, `docs/labs/`, `docs/part_107_license/`, `docs/software/`,
 `docs/final_project/`) and are organized by what a page **is**, not by which week uses it.
 
-A **Reference** section near the bottom of the nav lists the cross-cutting pages a second time —
-checklists, software guides, aerial measurement products, common flight issues — so they can be
-found without knowing which week they belong to. The same page appears at two nav entries; it is
-still one file with one URL.
 
 !!! warning "URLs do not follow the nav"
     Nav nesting in MkDocs does not change a page's URL. `docs/labs/2_measurements_and_methods.md`
-    is served at the same address whether it is filed under Week 5 or listed twice under Reference.
-    **Moving or renaming the file is what breaks a link.** Learning Suite's schedule links straight
+    is served at the same address wherever it sits in the nav.
+    **Moving or renaming the file is what breaks a link.** Canvas modules link straight
     to these pages, so reorganize the `nav:` block freely, but treat a file path as fixed once it is
     published.
 
@@ -53,7 +50,6 @@ still one file with one URL.
 | Path | Holds |
 |------|-------|
 | `docs/` | Every published page and image. Everything here is student-facing. |
-| `docs/weeks/` | The fifteen "This Week" index pages. |
 | `mkdocs.yml` | The `nav:` block — the authoritative page order and grouping. |
 | `fig_tools/` | Python scripts that generate the SVG figures. Not published; MkDocs never sees this folder. |
 | `planning/` | Working documents for people building the course: writing conventions, background, and the backlog. Tracked in git, not published to the site. |

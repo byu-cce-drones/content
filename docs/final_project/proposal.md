@@ -1,7 +1,8 @@
 # Project Proposal
 
 !!! abstract "Key Takeaways"
-    - Turn-in point 1 of 4, due **Thu, Nov 5 at 11:59 PM**. Worth **2.5%** of your course grade.
+    - Turn-in point 1 of 4, due **before your Week 11 lab starts**: Lab A Tue Mar 16, 9:00 AM;
+      Labs B and C Thu Mar 18, 8:00 AM. Worth **2.5%** of your course grade (30 points).
     - Turn in your permissions with it: any LAANC request, and the owner's OK if you already have it.
     - Commit to a **purpose**, not just a site: who needs this data, and what will they decide with it?
     - Make the flight plan **now**, before you fly. Every setting needs a reason.
@@ -21,10 +22,12 @@ The proposal is your group's plan, written before you fly. It shows three things
 
 Need an idea? See [Example Projects](project_ideas.md).
 
-The project is introduced in lecture on **Tuesday, Nov 3**. Form your group of two and start on your
-project idea then. The **Thursday, Nov 5 lab** is work time: write the proposal with your partner,
-check your site and permissions with a TA, and fill out a LAANC request if you need one. The proposal
-is due that night at 11:59 PM.
+The project is introduced in lecture on **Tuesday, Mar 9**. Form your group of two then, and write
+the proposal over the following week. It is due **before your Week 11 lab starts**.
+
+The **Week 11 lab** is the proposal lab. A TA goes through your proposal with you, checks the site
+and permissions, files a LAANC request with you if you need one, and confirms your flight week and
+drone. If the TA asks for changes, make them **before your flight**.
 
 ---
 
@@ -63,8 +66,8 @@ Every flight is supervised by a certified TA or instructor.
 
 **What to turn in with the proposal:**
 
-- **LAANC:** if your site needs it, the LAANC request you filled out with a TA (location, altitude,
-  date, and trip time).
+- **LAANC:** if your site needs it, say so and give the location, altitude, date, and time. A TA
+  files the request with you in the Week 11 lab.
 - **Property owner:** the owner's OK if you have it. Reaching an owner can take longer than two days,
   so if you are still waiting, say who you contacted, how, and when. You need the OK before you fly.
 
@@ -127,11 +130,14 @@ backup drone in case yours is taken. See [Drones](overview.md#drones).
 
 ## Turning it in
 
-Upload to Learning Suite by **Thu, Nov 5 at 11:59 PM**, one submission per group:
+Upload to **Canvas** before your Week 11 lab starts, one submission per group:
 
-- The proposal as **one PDF**, with both partners' names on the first line.
-- The flight plan file (KMZ) and your Mission Log.
-- Your permissions, if any: the LAANC request, and the owner's OK or a note on who you contacted.
+- [ ] The proposal as **one PDF**, with both partners' names on the first line and all six sections
+      above.
+- [ ] The flight plan file (**KMZ**).
+- [ ] Your **Mission Log** (the spreadsheet).
+- [ ] Your permissions, if any: the owner's OK, or a note on who you contacted, how, and when. (A
+      LAANC request is filed with a TA in the Week 11 lab.)
 
 ---
 
@@ -145,8 +151,11 @@ Scored on three criteria, 10 points each, **30 points total**. Both partners get
 | **Site, permissions, and time** | Site shown, hazards listed, airspace checked, every needed permission named with a plan to get it, and a time budget of 50 minutes or less | Most items present; one is missing or thin | Airspace or permissions not checked, no time budget, or several items missing |
 | **Flight plan** | Plan built in advance, every setting has a reason, and the settings fit the purpose | Plan built, but some settings are unexplained or do not fit | No plan, or the plan does not match the project |
 
-A section that is missing entirely scores **0**.
+A section that is missing entirely scores **0** for its criterion. "Every needed permission named"
+means each one you need (airspace, property owner, people and traffic) is listed with how and when
+you will get it; you do not need the owner's OK yet, but you do need it before you fly.
 
 !!! warning "Airspace and time are the gates"
     A proposal whose flight would not be legal, or that cannot fit in a 50-minute trip, is returned,
-    whatever else it does well. Fix it and resubmit before your flight day.
+    whatever else it does well. Fix it and resubmit before your flight day. The score is not
+    final until the fixed version is in.

@@ -4,7 +4,7 @@
     - Flying over people who are **not part of your operation** is allowed only if the aircraft fits one of **four categories** (§107.39).
     - **Category 1** is 0.55 lb (250 g) or less with no exposed rotating parts that would cut skin. **Categories 2 and 3** need a manufacturer's **Declaration of Compliance**. **Category 4** needs an airworthiness certificate.
     - Most mapping drones fit **no category**, so they may not fly over bystanders at all.
-    - Some rules can be **waived** by the FAA after a safety review; others, such as the alcohol limits and yielding right of way, never can.
+    - Some rules can be **waived** by the FAA after a safety review; others, such as the alcohol limits and careless or reckless operation, never can.
     - This is the most-missed topic on the real test.
 
 ---
@@ -38,7 +38,7 @@ The FAA may waive some Part 107 rules when the applicant shows the flight can be
 |---|---|
 | Beyond visual line of sight; visual observer rules | Alcohol and drug limits |
 | Over people and over moving vehicles | Careless or reckless operation |
-| Altitude, speed, visibility, cloud clearance | Yielding right of way |
+| Altitude, speed, visibility, cloud clearance | Flying close enough to an aircraft to create a collision hazard |
 | Several aircraft at once; flying from a moving vehicle | Holding a Remote Pilot Certificate |
 | Night lighting | Airport interference and TFRs |
 
@@ -67,10 +67,10 @@ The FAA may waive some Part 107 rules when the applicant shows the flight can be
 
     - (A) The 8-hour alcohol rule
     - (B) Flying beyond visual line of sight
-    - (C) Yielding to manned aircraft
+    - (C) The ban on careless or reckless operation
 
 ??? success "Answer"
-    **(B).** Beyond visual line of sight can be waived with a strong safety case. The alcohol limits and right of way can never be waived.
+    **(B).** Beyond visual line of sight can be waived with a strong safety case. The alcohol limits and the careless-or-reckless rule can never be waived (14 CFR 107.205 lists what can).
 
 ---
 

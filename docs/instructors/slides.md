@@ -104,7 +104,8 @@ that uses a course figure.
 1. Edit `docs/slides/week_NN.md` with the Marp VS Code preview open, so you can see each slide as
    you write it.
 2. Build the deck with `python fig_tools/build_slides.py`.
-3. Link it from that week's page (`docs/weeks/week_NN.md`), under the Tuesday lecture entry:
+3. List it on `class_resources/lecture_slides.md`, and link it from the week's lecture row on the
+   semester schedule page:
 
    ```markdown
    [Slides](../slides/week_05.html) · [PDF](../slides/week_05.pdf)

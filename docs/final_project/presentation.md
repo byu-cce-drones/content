@@ -1,26 +1,21 @@
 # Project Presentation
 
 !!! abstract "Key Takeaways"
-    - Turn-in point 3 of 4. Slides due **Mon, Dec 7**; present on **Tue Dec 8** or **Thu Dec 10** in
-      EB 321. Worth **2.5%** of your course grade.
-    - **12 minutes** to present, then **5 minutes** of questions.
+    - Turn-in point 3 of 4. Upload slides **before your Week 14 lab starts** (Lab A Tue Apr 6,
+      9:00 AM; Labs B and C Thu Apr 8, 8:00 AM), and present in that lab. Worth **2.5%** of your
+      course grade (30 points).
+    - **5 minutes** to present, then about **2 minutes** of questions.
     - Both partners present. **A student who does not present receives a zero.**
     - Present as a contractor reporting to a client: what you did, what you found, and what it
       means.
 
 ---
 
-## Days and sign-up
+## When and where
 
-Nine groups present over two days:
-
-| Day | Length | Groups |
-|---|---|---|
-| Tue, Dec 8 | 1 hour | 3 |
-| Thu, Dec 10 | 2 hours | 6 |
-
-Sign up for a slot on the sheet the TAs share. Be in the room for the whole session on your day,
-not just your slot.
+You present **in your own lab time in Week 14**, with the other groups from that lab (about six).
+At 5 minutes plus questions, every group fits in the 50 minutes, so the TAs keep strict time. The
+order is posted on Canvas. Be in the room for the whole lab, not just your slot.
 
 ---
 
@@ -36,7 +31,7 @@ The presentation must cover each of these:
 | **Data results and summary** | Your products and your measurement or observation. Use your own images. |
 | **Conclusion** | What you recommend, and what the data can and cannot support. |
 
-About 8 to 12 slides fits 12 minutes.
+About 5 to 7 slides fits 5 minutes. Practice once with a timer; at 5 minutes the TA stops you.
 
 !!! tip "Lead with the answer"
     Say your main finding in the first minute, then spend the rest of the time showing how you got
@@ -62,7 +57,10 @@ aloud.
 
 ## Turning it in
 
-Upload your slides (PDF or PPTX) to Learning Suite by **Monday, Dec 7**, one submission per group.
+Upload to **Canvas** before your Week 14 lab starts, one submission per group:
+
+- [ ] Your slides, as **PDF or PPTX**, with both partners' names on the first slide.
+
 Present from the uploaded file.
 
 ---
@@ -74,5 +72,5 @@ Scored on three criteria, 10 points each, **30 points total**.
 | Criterion | Exceeds (10) | Meets (8) | Below (0) |
 |---|---|---|---|
 | **Content** | All five required sections, each clear and supported by your own images | Most sections present; one is missing or thin | Most sections missing, or no presentation |
-| **Professional and informative** | Organized, on time, readable slides, and questions answered well | Professional, but runs long or short, or questions answered weakly | Disorganized or not professional |
+| **Professional and informative** | Organized, finished within 5 minutes, readable slides, and questions answered well | Professional, but over 5 minutes or well under, or questions answered weakly | Disorganized or not professional |
 | **Participation** *(scored per student)* | Both partners present equally | Partners do not contribute equally | Did not present: **0 for the whole assignment** |
