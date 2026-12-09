@@ -352,13 +352,19 @@ Before leaving the lab, consider the following questions:
 * What equipment was unique to certain aircraft?
 * Why might the checklist change depending on the mission even when using the same drone?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the following assignment after the lab. You will complete the questions in the Learning Suite quiz associated with this lab. The assignment is due before the next lab session.
+Complete the following assignment after the lab. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W04_Lab_Pre_Flight_Checklist.docx**](../answer_templates/W04_Lab_Pre_Flight_Checklist.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment. Attach your checklist files to the same submission.
+
 
 ### Create a Generic Drone Flight Checklist
 

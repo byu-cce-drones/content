@@ -278,7 +278,7 @@ Plan this mission on your own:
 9. Take a screenshot of the finished plan showing the flight path and the planner's numbers.
 10. Write a short justification of your two most important decisions.
 
-!!! question "Learning Suite Question"
+!!! question "Answer Template Question"
     For Mission 1, which constraint limited your plan the most? What did you change to meet it?
 
 ---
@@ -332,7 +332,7 @@ Plan this mission on your own, following the same steps as the first two and rec
 
     If you cannot meet every requirement, do not quietly drop one. Decide what you would do instead: split the flight across two batteries, map only the part of the site that matters most, or ask for a change to the constraints. Write down which requirement could not be met and why.
 
-!!! question "Learning Suite Question"
+!!! question "Answer Template Question"
     Put your three personal plans side by side. Which one would you be most confident flying tomorrow, and why?
 
 ---
@@ -380,19 +380,19 @@ Do these with your teammate at your desks, in between your personal missions:
 !!! note "Coordinating with Other Teams"
     Several teams will fly at Rock Canyon Park. Your flight area and takeoff location may need to stay clear of other teams' missions. Check with the teams around you before you finalize the plan.
 
-!!! question "Learning Suite Question"
+!!! question "Answer Template Question"
     What did your teammate catch during the check, or what did you catch in theirs? If nothing needed fixing, what did you check to be sure?
 
 ---
 
 ## Mission Log
 
-Record your results in the Mission Log spreadsheet. You will use these values to compare your missions, complete the Learning Suite quiz, and turn it in with your mission files.
+Record your results in the Mission Log spreadsheet. You will use these values to compare your missions, fill in the answer template, and turn it in with your mission files.
 
 !!! success "Download the Mission Log"
     [**Download lab03_mission_log.xlsx**](files/lab03_mission_log.xlsx)
 
-    Opens in Excel or Google Sheets. Fill in one column per mission, and upload the finished file to the Learning Suite assignment. The last row checks your flight-time calculation from the path distance and speed you enter.
+    Opens in Excel or Google Sheets. Fill in one column per mission, and upload the finished file to the lab's Canvas assignment. The last row checks your flight-time calculation from the path distance and speed you enter.
 
 The spreadsheet has the same rows as the table below:
 
@@ -452,17 +452,23 @@ Before leaving the lab, consider the following questions:
 * **Team Planning**: What was different about planning with a teammate? Did the check find anything?
 * **Data Quality**: Which of your four plans would produce the most useful data for an engineer, and what makes it the most useful?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the questions associated with this lab in Learning Suite, and turn in your mission files.
+Answer the questions in this lab's answer template, and turn in your mission files. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W06_Lab_Creating_Flight_Plans.docx**](../answer_templates/W06_Lab_Creating_Flight_Plans.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment.
+
 
 ### What to Turn In
 
-Upload these to the **Learning Suite assignment** for this lab:
+Upload these, with the answer template, to the lab's **Canvas assignment**:
 
 | For each mission | Mission 1 | Mission 2 | Mission 3 | Mission 4 (Team) |
 |---|:---:|:---:|:---:|:---:|
@@ -475,7 +481,7 @@ And once for the whole lab:
 
 Name each file so it can be matched to its mission, for example `Smith_M1_Stadium`. For the team mission, **both teammates** turn in the files, named with both last names, for example `Smith_Jones_RockCanyon`. If your team built its plan on the controller and has no KMZ file, ask the TA how to export it; if it cannot be exported, the photo of the controller screen is enough.
 
-The Learning Suite quiz will also ask for:
+The answer template also asks for:
 
 1. Your flight-time calculation for each mission.
 2. A short justification for the most important decision in each mission.

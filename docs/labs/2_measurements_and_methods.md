@@ -363,13 +363,19 @@ Before leaving the lab, consider the following questions:
 * **Choosing a Method**: In what situation might pacing be appropriate? When might Google Maps be sufficient? When would drone imagery and GIS be worth the additional time and effort?
 * **Engineering Impact**: How could measurement uncertainty affect an engineering or construction decision?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the questions associated with this lab in Learning Suite.
+Answer the questions in this lab's answer template. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W05_Lab_Measurements_and_Methods.docx**](../answer_templates/W05_Lab_Measurements_and_Methods.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment.
+
 
 Use your measurements and observations from the lab to support your responses.
 
