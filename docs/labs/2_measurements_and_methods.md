@@ -3,12 +3,12 @@
 !!! abstract "Key Takeaways"
     - **Week 5 lab, outside at the parking lot east of the Engineering Building. Dress for the weather.**
       Meet at EB B122 at the start of your lab.
-    - **Your first flight with a class drone:** launch, fly a square, land, and hand off to the other student at the station,
-      with a TA as pilot in charge. Your TRUST certificate must be on file.
-    - Two students at a time fly at the flight station; everyone else **calibrates their pace and paces
-      the parking lot** with one TA.
+    - **Your first flight with a class drone:** launch, fly a square, and land, one-on-one with a TA as
+      pilot in charge. Your TRUST certificate must be on file.
+    - Two flight stations, each with a TA and one drone: you fly one at a time with your own TA, while
+      everyone else **calibrates their pace and paces the parking lot** with the third TA.
     - **After the lab,** measure the same lot in **Google Maps** and in **QGIS** on a drone orthomosaic
-      (Parts 3 and 4), then answer the template. Due one week after your lab.
+      (Parts 4 and 5), then answer the template. Due one week after your lab.
     - The point: every measurement method has its own accuracy, effort and sources of error.
 
 ---
@@ -69,14 +69,16 @@ By completing this lab, students will:
 The lab is 50 minutes, outside. Meet at **EB B122** at the start of your lab; the TAs bring the
 drones and walk you to the parking lot east of the Engineering Building.
 
-**Staffing:** one TA runs the pacing for the whole group. The other TAs run the flight station,
-where **two students at a time** fly: one flies while the other observes, then they swap. When a
-pair finishes, the next two students rotate in from the pacing group.
+**Staffing (three TAs, about 12 students):** one TA runs the pacing with about **10 students**.
+The other two TAs each run a **flight station with one drone**, and **one student flies at each
+station** at the same time, so two students fly at once. When both flights are done, those two go
+back to pacing and the next two come over. With about six rounds in 40 minutes, each flight,
+including its checklist, takes about 6 minutes.
 
-| Time | Flight station (two students at a time) | Pacing group (one TA) |
+| Time | Two flight stations (one TA, one drone, one student each) | Pacing group (one TA, about 10 students) |
 |---|---|---|
-| 0–5 min | Safety brief for everyone; flight TAs set up the station | Safety brief |
-| 5–45 min | Students rotate through [Part 1 – First Flight](#part-1-first-flight), about 6 minutes per pair | [Part 2 – Pace Calibration](#part-2-pace-calibration) and [Part 3 – Parking Lot Measurement by Pacing](#part-3-parking-lot-measurement-by-pacing). The pacing TA sends the next two students to fly when the station calls |
+| 0–5 min | Safety brief for everyone; flight TAs set up their drones | Safety brief |
+| 5–45 min | Students rotate through [Part 1 – First Flight](#part-1-first-flight), two at a time, about 6 minutes per round | [Part 2 – Pace Calibration](#part-2-pace-calibration) and [Part 3 – Parking Lot Measurement by Pacing](#part-3-parking-lot-measurement-by-pacing). The pacing TA sends the next two students over when both flights land |
 | 45–50 min | Post-flight checklist, pack up | Finish your pacing numbers |
 
 The computer parts, [Part 4 – Google Maps](#part-4-google-maps-measurement) and
@@ -111,26 +113,25 @@ Throughout the lab, pay attention to:
 
 ### Part 1 – First Flight
 
-Your first flight with a class drone. A TA is the **pilot in charge** at the flight station and can
-take the controls at any time. The other student at the station is your **visual observer**: they watch the drone and
-the area, not the screen, and call out anything that approaches.
+Your first flight with a class drone. At your station, the TA is the **pilot in charge** and your
+**visual observer**: they watch the drone and the area, call out anything that approaches, and can
+take the controls at any time.
 
-1. With the other student reading, work through the class
+1. Read the class
    [Pre-Flight checklist](../class_resources/flight_check_list/pre_flight/pre_general.md) items the
-   TA points to, the way you practiced in the [Week 4 lab](1_flight_checklist.md).
+   TA points to aloud, and do each one, the way you practiced in the [Week 4 lab](1_flight_checklist.md).
 2. **Launch** to about 15 ft and **hover** for a few seconds. Check that the drone holds its position.
 3. **Fly a square** about 30 ft on a side, at the same height: forward, right, back, left. Keep the
    drone's nose pointed the same way the whole time (no yaw), so forward on the stick is always forward.
 4. Return over the takeoff point and **land**. Stop the motors.
-5. **Hand off:** swap roles with the other student; they fly while you observe.
-6. After both of you have flown, finish the
+5. Finish the
    [Post-Flight checklist](../class_resources/flight_check_list/post_flight/post_general.md) items the
-   TA points to, and go back to pacing.
+   TA points to (swap the battery if the TA asks), and go back to pacing. The next student comes over.
 
 !!! warning "Flight station rules"
     - TRUST certificate on file, or you do not fly.
     - Stay inside the area the TAs mark. Never fly over people or moving cars.
-    - Any TA or your observer can call **"Land"** at any time. Land at once and stop the motors.
+    - Your TA can call **"Land"** at any time. Land at once and stop the motors.
     - If the drone does something you do not expect, take your thumbs off the sticks: the drone
       stops and hovers. Then tell the TA.
 
