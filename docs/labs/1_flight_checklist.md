@@ -6,8 +6,9 @@
     - Flight checklists reduce human error. Drone operations divide into **pre-flight, during-flight
       and post-flight** procedures, plus a short **emergency** list.
     - A checklist is adapted to the drone, the equipment, the site and the mission.
-    - Read the [Background](#background) through [Writing a Checklist That Works](#writing-a-checklist-that-works)
-      before the lab. The lab is hands-on, so there is little time to read there.
+    - No reading is required before the lab. A TA spends the first 10 minutes on checklists; the rest
+      of the lab is setting up and taking down drones. The sections below are there for reference and
+      for the homework.
     - Homework: your own generic pre-flight, during-flight and post-flight checklists, due one week
       after your lab.
 
@@ -75,10 +76,10 @@ The lab is 50 minutes in EB B122. You work in pairs at a table with one drone sy
 
 | Time | What you do |
 |---|---|
-| 0–10 min | A TA walks through one setup and take-down using the class [Pre-Flight](../class_resources/flight_check_list/pre_flight/pre_general.md) and [Post-Flight](../class_resources/flight_check_list/post_flight/post_general.md) checklists, and shows what is unique to each drone system on the tables. |
-| 10–25 min | **Round 1** with your pair's drone: one partner reads the checklist aloud, the other does each step. See [Set Up and Take Down](#set-up-and-take-down). |
-| 25–40 min | **Round 2**: switch roles. If time allows, move to a different drone system. |
-| 40–50 min | TA check: everything packed, batteries counted, anything that went wrong written down. |
+| 0–10 min | **Checklist talk.** A TA explains pre-flight, during-flight, post-flight and emergency checklists (summarized in [Flight Checklist Structure](#flight-checklist-structure)) and walks through the class [Pre-Flight](../class_resources/flight_check_list/pre_flight/pre_general.md) and [Post-Flight](../class_resources/flight_check_list/post_flight/post_general.md) checklists. |
+| 10–28 min | **Round 1** with your pair's drone: one partner reads the checklist aloud, the other does each step. See [Set Up and Take Down](#set-up-and-take-down). |
+| 28–46 min | **Round 2**: switch roles. If time allows, move to a different drone system. |
+| 46–50 min | TA check: everything packed, batteries counted, anything that went wrong written down. |
 
 !!! warning "No flying unless a TA says so"
     Today you power the drones on and off, but you do not fly them. Your first flights are in the

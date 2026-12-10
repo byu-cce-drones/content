@@ -3,10 +3,10 @@
 !!! abstract "Key Takeaways"
     - **Week 5 lab, outside at the parking lot east of the Engineering Building. Dress for the weather.**
       Meet at EB B122 at the start of your lab.
-    - **Your first flight with a class drone:** launch, fly a square, land, and hand off to your partner,
+    - **Your first flight with a class drone:** launch, fly a square, land, and hand off to the other student at the station,
       with a TA as pilot in charge. Your TRUST certificate must be on file.
-    - While pairs take turns at the flight station, everyone else **calibrates their pace and paces
-      the parking lot**.
+    - Two students at a time fly at the flight station; everyone else **calibrates their pace and paces
+      the parking lot** with one TA.
     - **After the lab,** measure the same lot in **Google Maps** and in **QGIS** on a drone orthomosaic
       (Parts 3 and 4), then answer the template. Due one week after your lab.
     - The point: every measurement method has its own accuracy, effort and sources of error.
@@ -69,10 +69,14 @@ By completing this lab, students will:
 The lab is 50 minutes, outside. Meet at **EB B122** at the start of your lab; the TAs bring the
 drones and walk you to the parking lot east of the Engineering Building.
 
-| Time | Flight station (one pair at a time) | Everyone else |
+**Staffing:** one TA runs the pacing for the whole group. The other TAs run the flight station,
+where **two students at a time** fly: one flies while the other observes, then they swap. When a
+pair finishes, the next two students rotate in from the pacing group.
+
+| Time | Flight station (two students at a time) | Pacing group (one TA) |
 |---|---|---|
-| 0–5 min | TAs set up the station and give the safety brief to everyone | Safety brief |
-| 5–45 min | Pairs rotate through [Part 1 – First Flight](#part-1-first-flight), about 6 minutes per pair | [Part 2 – Pace Calibration](#part-2-pace-calibration) and [Part 3 – Parking Lot Measurement by Pacing](#part-3-parking-lot-measurement-by-pacing); a TA calls your pair when it is your turn to fly |
+| 0–5 min | Safety brief for everyone; flight TAs set up the station | Safety brief |
+| 5–45 min | Students rotate through [Part 1 – First Flight](#part-1-first-flight), about 6 minutes per pair | [Part 2 – Pace Calibration](#part-2-pace-calibration) and [Part 3 – Parking Lot Measurement by Pacing](#part-3-parking-lot-measurement-by-pacing). The pacing TA sends the next two students to fly when the station calls |
 | 45–50 min | Post-flight checklist, pack up | Finish your pacing numbers |
 
 The computer parts, [Part 4 – Google Maps](#part-4-google-maps-measurement) and
@@ -108,17 +112,17 @@ Throughout the lab, pay attention to:
 ### Part 1 – First Flight
 
 Your first flight with a class drone. A TA is the **pilot in charge** at the flight station and can
-take the controls at any time. Your partner is your **visual observer**: they watch the drone and
+take the controls at any time. The other student at the station is your **visual observer**: they watch the drone and
 the area, not the screen, and call out anything that approaches.
 
-1. With your partner reading, work through the class
+1. With the other student reading, work through the class
    [Pre-Flight checklist](../class_resources/flight_check_list/pre_flight/pre_general.md) items the
    TA points to, the way you practiced in the [Week 4 lab](1_flight_checklist.md).
 2. **Launch** to about 15 ft and **hover** for a few seconds. Check that the drone holds its position.
 3. **Fly a square** about 30 ft on a side, at the same height: forward, right, back, left. Keep the
    drone's nose pointed the same way the whole time (no yaw), so forward on the stick is always forward.
 4. Return over the takeoff point and **land**. Stop the motors.
-5. **Hand off:** swap roles with your partner; they fly while you observe.
+5. **Hand off:** swap roles with the other student; they fly while you observe.
 6. After both of you have flown, finish the
    [Post-Flight checklist](../class_resources/flight_check_list/post_flight/post_general.md) items the
    TA points to, and go back to pacing.
