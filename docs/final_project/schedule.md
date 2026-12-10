@@ -23,8 +23,9 @@ Lab A meets Tuesday 9:00–9:50; Labs B and C meet Thursday 8:00–8:50 and 9:00
 | 11 (Mar 16, 18) | Part 107 exam prep | **Proposal lab:** a TA reviews your proposal, files any LAANC request, and confirms your flight week and drone | **Project Proposal**, before your lab starts |
 | 12 (Mar 23, 25) | Guest speaker or project Q&A | **Flights, first half** of the groups in each lab time, from EB B122. Other groups: no lab | |
 | 13 (Mar 30, Apr 1) | FE prep: surveying review | **Flights, second half**, from EB B122. Other groups: no lab | **Flight and Data Processing** for Week 12 flights |
-| 14 (Apr 6, 8) | Project work and Q&A | **Presentations** at your lab time | **Slides**, before your lab starts. **Flight and Data Processing** for Week 13 flights |
+| 14 (Apr 6, 8) | Project work and Q&A | **Fly day:** re-flights and make-ups, if your TA asks you to come | **Flight and Data Processing** for Week 13 flights |
 | 15 (Apr 13) | Class recap | No lab | **Technical Memo**, Wed Apr 14, 11:59 PM |
+| Finals | — | **Presentations, Wed Apr 21, 11:00 AM–1:00 PM**, all groups together | **Slides**, Wed Apr 21, 11:00 AM |
 
 ---
 
@@ -36,7 +37,8 @@ Lab A meets Tuesday 9:00–9:50; Labs B and C meet Thursday 8:00–8:50 and 9:00
 | 11 | **Taken** | **Taken** (the proposal lab) |
 | 12 | **Taken** | **Taken only if your group flies this week** |
 | 13 | **Taken** | **Taken only if your group flies this week** |
-| 14 | **Taken** | **Taken** (presentations) |
+| 14 | **Taken** | Only if your TA asks you to come (re-flight or make-up) |
+| Finals | — | **Taken** (presentations, Wed Apr 21) |
 | 15 | **Taken** | No lab |
 
 On your flight day, attendance means being at EB B122 when your trip leaves.
@@ -50,8 +52,8 @@ On your flight day, attendance means being at EB B122 when your trip leaves.
 2. **[Flight and Data Processing](flight_and_data_processing.md)** — your flight record and processed
    products, due one week after your group flies. **Return the drone's SD card** or this turn-in
    scores 0.
-3. **[Project Presentation](presentation.md)** — slides uploaded before your Week 14 lab; present in
-   that lab.
+3. **[Project Presentation](presentation.md)** — slides uploaded by Wed Apr 21, 11:00 AM; present
+   in the final-exam block that day, 11:00 AM–1:00 PM.
 4. **[Technical Memo](report.md)** — one page of writing plus figures, due Wed Apr 14.
 
 ---

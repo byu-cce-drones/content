@@ -49,7 +49,7 @@ needs the data, why you flew it the way you did, and what the data can and canno
 |---|---|---:|---:|---|
 | 1 | [Project Proposal](proposal.md) | 2.5% | 30 | **Before your Week 11 lab starts:** Lab A Tue Mar 16, 9:00 AM; Labs B and C Thu Mar 18, 8:00 AM |
 | 2 | [Flight and Data Processing](flight_and_data_processing.md) | 5% | 50 | One week after your flight, 11:59 PM |
-| 3 | [Project Presentation](presentation.md) | 2.5% | 30 | Slides before your Week 14 lab starts; present in that lab |
+| 3 | [Project Presentation](presentation.md) | 2.5% | 30 | Slides by Wed Apr 21, 11:00 AM; present that day, 11:00 AM–1:00 PM |
 | 4 | [Technical Memo](report.md) | 5% | 30 | Wed Apr 14, 11:59 PM |
 | | **Total** | **15%** | | |
 

@@ -37,6 +37,7 @@ nav:
   - Start Here:
       - Schedule — Winter 2027: class_resources/schedule_winter_2027.md
       - Syllabus: class_resources/syllabus.md
+      - Week 1 Setup: class_resources/week1_setup.md
       # - Grading Policy: class_resources/grading_policy.md  # reverted 2026-09-04: describes a different course; syllabus is the single source
       - Lecture Slides: class_resources/lecture_slides.md
       - Teaching Assistants:
@@ -62,7 +63,7 @@ nav:
 
   - Labs:
       - Intro to Flying: labs/0_intro_to_flying.md
-      - Flight Practice: labs/flight_practice.md
+      - Your First Orthomosaic: labs/first_orthomosaic.md
       - Flight Checklist: labs/1_flight_checklist.md
       - Measurements and Methods: labs/2_measurements_and_methods.md
       - Rock Canyon 1 — Creating Flight Plans: labs/3_creating_flight_plans.md

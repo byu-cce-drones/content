@@ -1,10 +1,10 @@
 # Project Presentation
 
 !!! abstract "Key Takeaways"
-    - Turn-in point 3 of 4. Upload slides **before your Week 14 lab starts** (Lab A Tue Apr 6,
-      9:00 AM; Labs B and C Thu Apr 8, 8:00 AM), and present in that lab. Worth **2.5%** of your
+    - Turn-in point 3 of 4. Upload slides by **Wed Apr 21, 11:00 AM**, and present that day in
+      the final-exam block, **11:00 AM–1:00 PM**, with the whole class. Worth **2.5%** of your
       course grade (30 points).
-    - **5 minutes** to present, then about **2 minutes** of questions.
+    - **5 minutes** to present, then about **1 minute** of questions.
     - Both partners present. **A student who does not present receives a zero.**
     - Present as a contractor reporting to a client: what you did, what you found, and what it
       means.
@@ -13,9 +13,9 @@
 
 ## When and where
 
-You present **in your own lab time in Week 14**, with the other groups from that lab (about six).
-At 5 minutes plus questions, every group fits in the 50 minutes, so the TAs keep strict time. The
-order is posted on Canvas. Be in the room for the whole lab, not just your slot.
+All groups present together in the final-exam block, **Wed Apr 21, 11:00 AM–1:00 PM** (about 18
+groups). At 5 minutes plus questions, every group fits in the two hours only if the TAs keep strict
+time. The order and room are posted on Canvas. Be in the room for the whole block, not just your slot.
 
 ---
 
@@ -57,7 +57,7 @@ aloud.
 
 ## Turning it in
 
-Upload to **Canvas** before your Week 14 lab starts, one submission per group:
+Upload to **Canvas** by **Wed Apr 21, 11:00 AM**, one submission per group:
 
 - [ ] Your slides, as **PDF or PPTX**, with both partners' names on the first slide.
 

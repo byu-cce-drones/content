@@ -161,13 +161,13 @@ Lab A's work is due **Tue Jan 19 at 11:59 PM**; Labs B and C's work is due **Thu
 
 | Assignment | Due |
 |---|---|
-| [TRUST Certificate](../gen_reading/trust_certificate.md) | **Sat Jan 9, 11:59 PM** |
+| [TRUST Certificate](../gen_reading/trust_certificate.md) | **Tue Jan 12, 8:00 AM**, before the first lab |
+| [Week 1 Setup check-off](week1_setup.md) (Teams, CAEDM, J drive, Bentley account, QGIS) | **Tue Jan 12, 8:00 AM**. Students who add the class late: as soon as you can, with no penalty |
 | Syllabus quiz | **Wed Jan 13, 11:59 PM** (the university add/drop deadline) |
-| Bentley student account | **Tue Mar 2, 11:59 PM**, one week after the Feb 23 software lecture. **Lab A: create it before your lab at 9:00 AM that morning**, because that lab uses it |
 | Final project partner | Chosen at the project introduction, **Tue Mar 9**; no separate deadline |
 | [Project proposal](../final_project/proposal.md) | **Before your proposal lab starts**: Lab A **Tue Mar 16, 9:00 AM**; Labs B and C **Thu Mar 18, 8:00 AM**. TAs review it with you in the lab; any fixes are due before your flight |
 | [Flight and data processing](../final_project/flight_and_data_processing.md) | One week after your group's flight, 11:59 PM |
-| [Presentation slides](../final_project/presentation.md) | **Before your lab starts** on presentation day: Lab A **Tue Apr 6, 9:00 AM**; Labs B and C **Thu Apr 8, 8:00 AM** |
+| [Presentation slides](../final_project/presentation.md) | **Wed Apr 21, 11:00 AM**, before the presentations start (final-exam block, 11:00 AM–1:00 PM) |
 | [Final technical memo](../final_project/report.md) | **Wed Apr 14, 11:59 PM** (last day of classes) |
 | Part 107 practice test (your final) | Opens **Thu Mar 18**, closes **Wed Apr 21, 11:59 PM** (last day of finals) |
 
@@ -326,8 +326,9 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 
 * Course overview and syllabus
 * FAA Part 107: what it is, and how it runs through the semester
-* TRUST Certificate assignment
-* Tour by lab-time group: the lecture hall (a look at the drones), the drone lab (EB B122), and the computer lab (CB 308)
+* TRUST Certificate and the Week 1 Setup check-off, both due before the first lab
+* Two groups take turns: a tour of the drone lab (EB B122, and how to get into it) and account and
+  software setup on your laptop in CTB 250
 
 ### Week 2 — What Is Surveying? Drone Measurement Products
 
@@ -339,13 +340,12 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
   * Basic controls and flight drills
   * Troubleshooting
 
-### Week 3 — FAA Rules and Flight Practice
+### Week 3 — How Photos Become 3D
 
-* FAA Part 107 regulations: who needs a certificate, where and how high you can fly, flying over people
-* Mini Drone Lab Part 2 (CTB 250):
-
-  * Open flying and obstacle courses
-  * More time on the controls
+* Aerotriangulation: how overlapping photos become an orthomosaic and a 3D model
+* Bentley iTwin overview
+* First orthomosaic lab (CTB 250, bring a laptop): start a processing job, and fly the mini drones
+  while it runs
 
 ### Week 4 — GIS, Coordinate Systems, and Pre-Flight Procedures
 
@@ -353,15 +353,14 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 * Coordinate systems: latitude and longitude, UTM, state plane
 * Flight checklist lab with the class drones:
 
-  * Setup, batteries, controllers, and calibration
+  * Setup and take-down, batteries, controllers, and calibration
   * Pre-flight and post-flight checklists
-  * First flights: takeoff, climb, a manual photo, landing
 
 ### Week 5 — Measurements and Field Practice
 
 * Accuracy, precision, and error
 * Measurement methods and applications
-* Measurement lab: pacing, manual photos, and more flying
+* Measurement lab: first class-drone flights (launch, fly a square, land), pacing, and manual photos
 
 ### Week 6 — Mission Planning
 
@@ -372,10 +371,9 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 
 * Thursday: optional free fly day, open to all lab times
 
-### Week 8 — Photogrammetry and Flight Operations
+### Week 8 — FAA Rules and Flight Operations
 
-* How photos become 3D (aerotriangulation) and why a model fails
-* Bentley iTwin overview
+* FAA Part 107 regulations: who needs a certificate, where and how high you can fly, flying over people
 * Rock Canyon, Part 2: mission flight
 
 ### Week 9 — Advanced Sensors and Data Processing
@@ -392,7 +390,7 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 
 * FAA Part 107 exam review
 * Part 107 practice test opens
-* Proposal lab: TAs review each group's proposal
+* Proposal lab: TAs review each group's proposal, then you fly
 
 ### Week 12 — Project Flights
 
@@ -404,12 +402,17 @@ The list below gives the topics for each week of Winter 2027. Dates, rooms, read
 * FE-style surveying review
 * Final project flights, second half of the groups
 
-### Week 14 — Final Presentations
+### Week 14 — Project Work
 
 * Project work and questions
-* Final project presentations in each lab time
+* Fly day: project re-flights and make-ups for labs lost to weather
 
 ### Week 15 — Course Review
 
 * Course recap and Part 107 review
 * No lab
+
+### Finals — Final Presentations
+
+* Final project presentations, **Wed Apr 21, 11:00 AM–1:00 PM**, everyone together
+* Part 107 practice test (your final) closes Wed Apr 21

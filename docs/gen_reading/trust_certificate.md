@@ -5,7 +5,8 @@
       TRUST certificate.** The first flying lab is in Week 2, so do this in Week 1.
     - TRUST is free, online, takes about 30 minutes, and is designed so that everyone passes.
     - The FAA does not keep a copy. Download the certificate when you finish and keep it.
-    - Submit it to the TRUST Certificate assignment in Learning Suite. It counts toward your grade.
+    - Submit it to the **W1 · TRUST Certificate** assignment on Canvas by **Tue Jan 12, 8:00 AM**.
+      It counts toward your grade.
     - TRUST is not Part 107. Part 107 is the separate certificate for flying commercially, and the
       course prepares you for it later.
 
@@ -65,9 +66,9 @@ depth, in the Part 107 material.
 
 ## Submitting it
 
-Upload the PDF to the **TRUST Certificate** assignment in Learning Suite. The syllabus counts it
-under Exams, and you must have it on file before you take part in any flight lab. See Learning Suite
-for the due date.
+Upload the PDF to the **W1 · TRUST Certificate** assignment on Canvas by **Tue Jan 12, 8:00 AM**.
+It has its own grade group in the syllabus, and you must have it on file before you take part in
+any flight lab.
 
 ---
 
