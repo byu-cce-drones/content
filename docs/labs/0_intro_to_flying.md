@@ -298,13 +298,19 @@ Before leaving the lab, consider the following questions:
 * Why might losing orientation be more serious when operating a larger drone?
 * What safety habits from today's lab should continue every time you fly a drone?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the following assignment after the lab. You will complete the questions in the Learning Suite quiz associated with this lab. The assignment is due before the next lab session.
+Complete the following assignment after the lab. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W02_Lab_Intro_to_Flying.docx**](../answer_templates/W02_Lab_Intro_to_Flying.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment.
+
 
 ### Part 1 – Controller Diagram
 

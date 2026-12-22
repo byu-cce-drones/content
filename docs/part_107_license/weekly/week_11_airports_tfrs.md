@@ -1,4 +1,4 @@
-# Part 107, Week 11 — Airports, Traffic Patterns, and TFRs
+# Part 107, Week 10 — Airports, Traffic Patterns, and TFRs
 
 !!! abstract "Key Takeaways"
     - Even where no authorization is needed, you may **not interfere with airport traffic** (§107.43), so you need to know where airplanes fly.

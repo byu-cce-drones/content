@@ -1,7 +1,8 @@
 # Technical Memo
 
 !!! abstract "Key Takeaways"
-    - Turn-in point 4 of 4, due **Thu, Dec 10**. Worth **5%** of your course grade.
+    - Turn-in point 4 of 4, due **Wed, Apr 14 at 11:59 PM** (the last day of classes; it cannot
+      be late). Worth **5%** of your course grade (30 points).
     - Write it as a contractor reporting to a project manager: everything they need, nothing they
       do not.
     - **No more than one page of writing.** Figures and tables can add more pages.
@@ -76,7 +77,12 @@ the Engineering Building, with notes on why each section is written the way it i
 
 ## Turning it in
 
-Upload **one PDF per group** to Learning Suite by **Thursday, Dec 10**.
+Upload to **Canvas** by **Wednesday, Apr 14 at 11:59 PM**, one submission per group:
+
+- [ ] The memo as **one PDF**: the header and all six sections, in order.
+- [ ] Every figure numbered, captioned, and referred to in the text.
+
+No work is accepted after Apr 14, so this one cannot be turned in late.
 
 ---
 

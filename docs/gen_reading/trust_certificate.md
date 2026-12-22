@@ -5,7 +5,8 @@
       TRUST certificate.** The first flying lab is in Week 2, so do this in Week 1.
     - TRUST is free, online, takes about 30 minutes, and is designed so that everyone passes.
     - The FAA does not keep a copy. Download the certificate when you finish and keep it.
-    - Submit it to the TRUST Certificate assignment in Learning Suite. It counts toward your grade.
+    - Submit it to the **W1 · TRUST Certificate** assignment on Canvas by **Tue Jan 12, 8:00 AM**.
+      It counts toward your grade.
     - TRUST is not Part 107. Part 107 is the separate certificate for flying commercially, and the
       course prepares you for it later.
 
@@ -65,9 +66,9 @@ depth, in the Part 107 material.
 
 ## Submitting it
 
-Upload the PDF to the **TRUST Certificate** assignment in Learning Suite. The syllabus counts it
-under Exams, and you must have it on file before you take part in any flight lab. See Learning Suite
-for the due date.
+Upload the PDF to the **W1 · TRUST Certificate** assignment on Canvas by **Tue Jan 12, 8:00 AM**.
+It has its own grade group in the syllabus, and you must have it on file before you take part in
+any flight lab.
 
 ---
 
@@ -76,7 +77,8 @@ for the due date.
 TRUST covers the recreational-style flying you do in this class. **Part 107** is the separate, harder
 certificate you need to fly for work, earned by passing an FAA knowledge test at a testing center.
 [FAA Part 107 Overview](../part_107_license/faa_exam_planning_and_overview.md) introduces the rules
-in [Week 3](../weeks/week_03.md), and [Week 9](../weeks/week_09.md) is exam preparation.
+in Week 3, and the Week 11 lecture is exam preparation; see the
+[class schedule](../class_resources/schedule_winter_2027.md).
 
 ---
 

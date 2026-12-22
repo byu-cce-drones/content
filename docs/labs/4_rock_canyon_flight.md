@@ -8,3 +8,10 @@
     Check back before the lab meets.
 
 ![logo_with_coming_soon.png](../images/logo_with_coming_soon.png)
+
+## Turn In
+
+!!! success "Download the answer template"
+    [**Download W08_Lab_Rock_Canyon_Park_Flight.docx**](../answer_templates/W08_Lab_Rock_Canyon_Park_Flight.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment.

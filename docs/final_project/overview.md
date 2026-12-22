@@ -4,8 +4,11 @@
     - Everything from this semester comes together: pick a civil or construction engineering
       question, plan a flight for it, fly it, process the data, and report what you found.
     - You work in **groups of 2**.
-    - The project has **four turn-in points**, worth **15%** of your course grade together.
+    - The project has **four turn-in points**, worth **15%** of your course grade together. The
+      [table below](#the-four-turn-in-points) lists exactly what to upload for each one.
     - Each turn-in builds on the one before it, so a late or weak proposal costs you later.
+    - **Return the drone's SD card.** A group that does not gets **0** on Flight and Data
+      Processing, the largest turn-in.
 
 **Introduction slides:** [Slides](../slides/final_project.html) · [PDF](../slides/final_project.pdf) ·
 [PPTX](../slides/final_project.pptx)
@@ -42,16 +45,28 @@ needs the data, why you flew it the way you did, and what the data can and canno
 
 ## The four turn-in points
 
-| # | Turn-in | Weight | Due |
-|---|---|---:|---|
-| 1 | [Project Proposal](proposal.md) | 2.5% | Thu, Nov 5, 11:59 PM |
-| 2 | [Flight and Data Processing](flight_and_data_processing.md) | 5% | One week after your flight |
-| 3 | [Project Presentation](presentation.md) | 2.5% | Slides due Mon, Dec 7. Present Dec 8 or Dec 10 |
-| 4 | [Technical Memo](report.md) | 5% | Thu, Dec 10 |
-| | **Total** | **15%** | |
+| # | Turn-in | Weight | Points | Due |
+|---|---|---:|---:|---|
+| 1 | [Project Proposal](proposal.md) | 2.5% | 30 | **Before your Week 11 lab starts:** Lab A Tue Mar 16, 9:00 AM; Labs B and C Thu Mar 18, 8:00 AM |
+| 2 | [Flight and Data Processing](flight_and_data_processing.md) | 5% | 50 | One week after your flight, 11:59 PM |
+| 3 | [Project Presentation](presentation.md) | 2.5% | 30 | Slides by Wed Apr 21, 11:00 AM; present that day, 11:00 AM–1:00 PM |
+| 4 | [Technical Memo](report.md) | 5% | 30 | Wed Apr 14, 11:59 PM |
+| | **Total** | **15%** | | |
 
-The full week-by-week plan is on the [Final Weeks Schedule](schedule.md). Weights are from the
-[syllabus](../class_resources/syllabus.md). Final project work cannot be turned in late.
+Turn everything in on **Canvas**, one submission per group. Each turn-in's page has a checklist of
+exactly what to upload and the rubric it is graded on.
+
+| Turn-in | What you upload |
+|---|---|
+| Proposal | One PDF (about one page) · the flight plan KMZ · your Mission Log · any permissions |
+| Flight and Data Processing | Flight record PDF · proof of permission · product screenshots and your measurement · all raw photos in the class shared folder · **the SD card handed back to a TA** |
+| Presentation | Slides (PDF or PPTX) |
+| Technical Memo | One PDF |
+
+The week-by-week plan is on the [Final Weeks Schedule](schedule.md). Weights are from the
+[syllabus](../class_resources/syllabus.md). Late work follows the
+[syllabus late-work rule](../class_resources/syllabus.md#late-work), but nothing is accepted after
+Wed Apr 14, 11:59 PM, the day the memo is due.
 
 ---
 
@@ -59,9 +74,10 @@ The full week-by-week plan is on the [Final Weeks Schedule](schedule.md). Weight
 
 - Groups are **2 students**. Both members get the same score, except on the presentation, where a
   student who does not present gets a zero.
-- Each group signs up for **one 50-minute trip**: 8:00–8:50 or 9:00–9:50 on Thu Nov 12 (5 groups)
-  or Thu Nov 19 (4 groups), on the [flight sign-up sheet](https://docs.google.com/spreadsheets/d/1-hEvm97lUHL3hY51JkCKc-cPAqJRwi-Ihlb1KQrEZ54/edit?usp=sharing). Be at **EB B122** by the start of
-  your trip; it leaves on time, and the trip covers travel, flying, and getting back.
+- Each group flies **once, during its own lab time**, in Week 12 or Week 13. Half the groups in
+  each lab time fly each week, one group per drone. You choose your week and drone on the sign-up
+  sheet the TAs post on Canvas. Be at **EB B122** by the start of your lab; the trip leaves on time,
+  and the 50 minutes cover travel, flying, and getting back.
 - Your group works out what permissions the flight needs. If it needs LAANC authorization, a TA
   files it with you.
 - Every flight has a certified TA or instructor supervising, and only one larger drone can be in the
@@ -86,7 +102,7 @@ in the most demand. **If your project only needs regular photos, plan on the Min
 ## Software
 
 Process your images with [Bentley iTwin Capture Modeler](../software/bentley_itwin.md) and measure
-with [QGIS](../software/qgis_measurements.md), the same tools you used in the Week 7 and Week 4 labs.
+with [QGIS](../software/qgis_measurements.md), the same tools you used in the Week 9 and Week 4 labs.
 
 ---
 

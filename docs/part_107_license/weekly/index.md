@@ -12,7 +12,7 @@
 
 The FAA Part 107 knowledge test covers regulations, airspace, operations, weather, and aircraft performance. Cramming it in one week does not work well: the rules blur together and the chart questions need practice. Instead, each week adds one piece, tied where possible to what the class is doing that week. Reading a sectional chart lands in the same week as coordinate systems; reading a weather report lands in the week of the Rock Canyon flight.
 
-The two full Part 107 lectures (Week 3 and Week 10) tie the pieces together.
+The two full Part 107 lectures (Week 3 and Week 11) tie the pieces together.
 
 ---
 
@@ -30,7 +30,7 @@ The two full Part 107 lectures (Week 3 and Week 10) tie the pieces together.
 | 8 | [Reading a METAR](week_08_metar.md) | Weather |
 | 9 | [Weather, Density Altitude, and Batteries](week_09_weather_performance.md) | Weather, Loading and performance |
 | 10 | **Part 107 lecture:** [Knowledge Review](../part_107_knowledge_review.md) (exam preparation) | All |
-| 11 | [Airports, Traffic Patterns, and TFRs](week_11_airports_tfrs.md) | Airspace, Operations |
+| 10 | [Airports, Traffic Patterns, and TFRs](week_11_airports_tfrs.md) | Airspace, Operations |
 | 12 | [Flying Over People and Waivers](week_12_over_people.md) | Regulations |
 | 13 | [Decision-Making: PAVE, IMSAFE, and Hazardous Attitudes](week_13_decision_making.md) | Operations |
 | 14 | [Emergencies, Reporting, Registration, and Remote ID](week_14_responsibilities.md) | Regulations, Operations |

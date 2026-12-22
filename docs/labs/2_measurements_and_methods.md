@@ -1,12 +1,15 @@
 # Measurement Lab
 
-## Key Takeaways
-
-1. Measurement accuracy depends on both the tool being used and the person collecting or interpreting the measurement.
-2. Calibrating your pace provides a simple method for estimating distances in the field.
-3. Different measurement methods provide different levels of accuracy, effort, and efficiency.
-4. High-resolution drone imagery and GIS software can be used to make detailed measurements without physically measuring every feature in the field.
-5. Understanding uncertainty and sources of error is an important part of evaluating any measurement.
+!!! abstract "Key Takeaways"
+    - **Week 5 lab, outside at the parking lot east of the Engineering Building. Dress for the weather.**
+      Meet at EB B122 at the start of your lab.
+    - **Your first flight with a class drone:** launch, fly a square, and land, one-on-one with a TA as
+      pilot in charge. Your TRUST certificate must be on file.
+    - Two flight stations, each with a TA and one drone: you fly one at a time with your own TA, while
+      everyone else **calibrates their pace and paces the parking lot** with the third TA.
+    - **After the lab,** measure the same lot in **Google Maps** and in **QGIS** on a drone orthomosaic
+      (Parts 4 and 5), then answer the template. Due one week after your lab.
+    - The point: every measurement method has its own accuracy, effort and sources of error.
 
 ---
 
@@ -22,7 +25,7 @@ Web-based mapping tools, such as Google Maps, allow measurements to be made remo
 
 Drone imagery provides another method for collecting measurement data. A series of overlapping aerial photographs can be processed into an orthomosaic, which combines many individual photographs into a single geometrically corrected image. GIS software, such as QGIS, can then be used to measure distances and areas directly from that imagery.
 
-In this lab, you will compare three different methods for estimating area:
+In this lab and its homework, you will compare three different methods for estimating area:
 
 * **Human Pacing** – A traditional field estimation method
 * **Google Maps** – A web-based aerial imagery measurement method
@@ -36,37 +39,56 @@ The goal is not only to determine which method produces the most accurate result
 
 By completing this lab, students will:
 
-1. Calibrate their walking pace in feet per step.
-2. Use pacing to estimate distances and areas in the field.
-3. Measure the dimensions of a parking stall and driving lane.
-4. Use Google Maps to estimate area from aerial imagery.
-5. Use QGIS and a drone-generated orthomosaic to measure area.
-6. Compare measurements obtained using different methods.
-7. Identify sources of uncertainty and measurement error.
-8. Evaluate when different measurement methods may be appropriate.
+1. Fly a class drone through a launch, a square pattern and a landing, using the class checklists.
+2. Calibrate their walking pace in feet per step.
+3. Use pacing to estimate distances and areas in the field.
+4. Measure the dimensions of a parking stall and driving lane.
+5. Use Google Maps to estimate area from aerial imagery.
+6. Use QGIS and a drone-generated orthomosaic to measure area.
+7. Compare measurements obtained using different methods.
+8. Identify sources of uncertainty and measurement error.
+9. Evaluate when different measurement methods may be appropriate.
 
 ---
 
 ## Required Materials
 
-1. Measuring tape or known-distance reference provided by the TAs
-2. Google Maps  (web browser)
-3. QGIS software
-4. **EB-Parking-1-22-26-orthophoto.tif** (provided below)
-5. Lab Worksheet
-6. Calculator, if needed
+1. Class drones, controllers and batteries (set up by the TAs at the flight station)
+2. Your TRUST certificate on file in Canvas
+3. Measuring tape or known-distance reference provided by the TAs
+4. Google Maps  (web browser)
+5. QGIS software
+6. **EB-Parking-1-22-26-orthophoto.tif** (provided below)
+7. Lab Worksheet
+8. Calculator, if needed
 
 ---
 
-## Lab Overview
+## How the Lab Runs
 
-This lab will focus on comparing several methods for measuring the same physical area.
+The lab is 50 minutes, outside. Meet at **EB B122** at the start of your lab; the TAs bring the
+drones and walk you to the parking lot east of the Engineering Building.
 
-You will begin by calibrating your walking pace using a known distance. You will then use your calibrated pace to estimate the dimensions of the parking lot east of the Engineering Building.
+**Staffing (three TAs, about 12 students):** one TA runs the pacing with about **10 students**.
+The other two TAs each run a **flight station with one drone**, and **one student flies at each
+station** at the same time, so two students fly at once. When both flights are done, those two go
+back to pacing and the next two come over. With about six rounds in 40 minutes, each flight,
+including its checklist, takes about 6 minutes.
 
-After completing the field measurements, you will measure the same area using Google Maps.
+| Time | Two flight stations (one TA, one drone, one student each) | Pacing group (one TA, about 10 students) |
+|---|---|---|
+| 0–5 min | Safety brief for everyone; flight TAs set up their drones | Safety brief |
+| 5–45 min | Students rotate through [Part 1 – First Flight](#part-1-first-flight), two at a time, about 6 minutes per round | [Part 2 – Pace Calibration](#part-2-pace-calibration) and [Part 3 – Parking Lot Measurement by Pacing](#part-3-parking-lot-measurement-by-pacing). The pacing TA sends the next two students over when both flights land |
+| 45–50 min | Post-flight checklist, pack up | Finish your pacing numbers |
 
-Finally, you will use a high-resolution orthomosaic collected by a drone and measure the parking lot using QGIS.
+The computer parts, [Part 4 – Google Maps](#part-4-google-maps-measurement) and
+[Part 5 – QGIS](#part-5-drone-orthomosaic-measurement-in-qgis), are done **after the lab**, before
+the homework is due.
+
+!!! warning "Bad weather"
+    If it is only cold, we fly. If wind, rain or snow makes flying unsafe, the TAs cancel the flight
+    station: you calibrate and pace in the EB hallway, walk the parking lot later in the week, and fly
+    at the next make-up or free fly day.
 
 Throughout the lab, pay attention to:
 
@@ -89,7 +111,33 @@ Throughout the lab, pay attention to:
 
 ## Activity Instructions
 
-You may complete this lab using either the **online results table** or a printed **lab worksheet**.
+### Part 1 – First Flight
+
+Your first flight with a class drone. At your station, the TA is the **pilot in charge** and your
+**visual observer**: they watch the drone and the area, call out anything that approaches, and can
+take the controls at any time.
+
+1. Read the class
+   [Pre-Flight checklist](../class_resources/flight_check_list/pre_flight/pre_general.md) items the
+   TA points to aloud, and do each one, the way you practiced in the [Week 4 lab](1_flight_checklist.md).
+2. **Launch** to about 15 ft and **hover** for a few seconds. Check that the drone holds its position.
+3. **Fly a square** about 30 ft on a side, at the same height: forward, right, back, left. Keep the
+   drone's nose pointed the same way the whole time (no yaw), so forward on the stick is always forward.
+4. Return over the takeoff point and **land**. Stop the motors.
+5. Finish the
+   [Post-Flight checklist](../class_resources/flight_check_list/post_flight/post_general.md) items the
+   TA points to (swap the battery if the TA asks), and go back to pacing. The next student comes over.
+
+!!! warning "Flight station rules"
+    - TRUST certificate on file, or you do not fly.
+    - Stay inside the area the TAs mark. Never fly over people or moving cars.
+    - Your TA can call **"Land"** at any time. Land at once and stop the motors.
+    - If the drone does something you do not expect, take your thumbs off the sticks: the drone
+      stops and hovers. Then tell the TA.
+
+### Recording your measurements
+
+You may record the measurements using either the **online results table** or a printed **lab worksheet**.
 
 !!! success "Lab Materials"
     [**Open the Measurement Results Table**](#measurement-results)
@@ -100,7 +148,7 @@ Use one of these resources to record your measurements, calculations, observatio
 
 Make sure you keep your results organized, as you will use them later to compare the different measurement methods and complete the lab questions.
 
-### Part 1 – Pace Calibration
+### Part 2 – Pace Calibration
 
 Before using pacing to estimate a distance, you first need to determine the approximate length of your normal walking pace.
 
@@ -134,7 +182,7 @@ Record your calculated pace length. You will use this value during the next part
 
 ---
 
-### Part 2 – Parking Lot Measurement by Pacing
+### Part 3 – Parking Lot Measurement by Pacing
 
 You will now use your calibrated pace to estimate the dimensions of the parking lot located just east of the Engineering Building.
 
@@ -217,9 +265,9 @@ Record your observations on your worksheet.
 
 ---
 
-### Part 3 – Google Maps Measurement 
+### Part 4 – Google Maps Measurement
 
-You will now estimate the same areas using aerial imagery available through Google Maps.
+**After the lab.** You will now estimate the same areas using aerial imagery available through Google Maps.
 
 1. Open Google Maps.
 2. Navigate to the parking lot east of the Engineering Building.
@@ -248,9 +296,9 @@ Zoom in as closely as necessary to identify the parking lot boundary.
 
 ---
 
-### Part 4 – Drone Orthomosaic Measurement in QGIS
+### Part 5 – Drone Orthomosaic Measurement in QGIS
 
-For the final measurement method, you will use high-resolution aerial imagery collected by a drone.
+**After the lab.** For the final measurement method, you will use high-resolution aerial imagery collected by a drone. Everyone uses this same orthomosaic, so the answers can be compared and graded.
 
 The individual drone photographs have already been processed into an orthomosaic. An orthomosaic combines multiple overlapping photographs into a single geometrically corrected image that can be used for mapping and measurement.
 
@@ -352,7 +400,7 @@ Consider:
 
 ## In Lab Reflection
 
-Before leaving the lab, consider the following questions:
+When you have finished all five parts, consider the following questions:
 
 * **Prediction Check**: Did the measurement methods rank in accuracy the way you predicted at the beginning of the lab? Why or why not?
 * **The Winner**: Which method produced the largest value? Which produced the smallest?
@@ -363,13 +411,20 @@ Before leaving the lab, consider the following questions:
 * **Choosing a Method**: In what situation might pacing be appropriate? When might Google Maps be sufficient? When would drone imagery and GIS be worth the additional time and effort?
 * **Engineering Impact**: How could measurement uncertainty affect an engineering or construction decision?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the questions associated with this lab in Learning Suite.
+Finish Parts 4 and 5 (Google Maps and QGIS), then answer the questions in this lab's answer
+template. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W05_Lab_Measurements_and_Methods.docx**](../answer_templates/W05_Lab_Measurements_and_Methods.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment.
+
 
 Use your measurements and observations from the lab to support your responses.
 

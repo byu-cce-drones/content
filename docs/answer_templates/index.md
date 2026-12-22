@@ -4,6 +4,12 @@ Labs and lecture reactions are turned in on Canvas as **one uploaded file**. Dow
 the assignment, answer in the box under each question (keep the question headings), and upload it as a
 Word file or PDF. Each template also links the page with the full instructions.
 
+## Week 1
+
+| Week | Assignment | Template |
+|---|---|---|
+| 1 | [Week 1 Setup](../class_resources/week1_setup.md) check-off | [W01_Setup_Check_Off.docx](W01_Setup_Check_Off.docx) |
+
 ## Labs
 
 | Week | Lab | Template |
@@ -20,10 +26,10 @@ Word file or PDF. Each template also links the page with the full instructions.
 | Week | Reaction | Template |
 |---|---|---|
 | 2 | Surveying With Drones | [W02_Lecture_Reaction_Surveying.docx](W02_Lecture_Reaction_Surveying.docx) |
-| 3 | Part 107 License | [W03_Lecture_Reaction_Part_107.docx](W03_Lecture_Reaction_Part_107.docx) |
 | 4 | [QGIS](../software/qgis_measurements.md) | [W04_Lecture_Reaction_QGIS.docx](W04_Lecture_Reaction_QGIS.docx) |
 | 5 | Measurements | [W05_Lecture_Reaction_Measurements.docx](W05_Lecture_Reaction_Measurements.docx) |
 | 6 | Mission Planning | [W06_Lecture_Reaction_Mission_Planning.docx](W06_Lecture_Reaction_Mission_Planning.docx) |
+| 8 | Part 107 License | [W03_Lecture_Reaction_Part_107.docx](W03_Lecture_Reaction_Part_107.docx) |
 
 The other reactions (Aerotriangulation, Sensors, Part 107 Exam Prep, Guest Lecture) have their
 instructions on Canvas and need no template.

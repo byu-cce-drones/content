@@ -37,105 +37,77 @@ nav:
   - Start Here:
       - Schedule — Winter 2027: class_resources/schedule_winter_2027.md
       - Syllabus: class_resources/syllabus.md
+      - Week 1 Setup: class_resources/week1_setup.md
       # - Grading Policy: class_resources/grading_policy.md  # reverted 2026-09-04: describes a different course; syllabus is the single source
+      - Lecture Slides: class_resources/lecture_slides.md
       - Teaching Assistants:
           - About the TAs: class_resources/ta/tas.md
           - Office Hours: class_resources/ta/ta_hours.md
 
-  - Slides: class_resources/lecture_slides.md
-
-  - Part 107 Every Week:
-      - Overview: part_107_license/weekly/index.md
-      - Week 2 — Which Rules Apply: part_107_license/weekly/week_02_which_rules.md
-      - Week 4 — Sectional Charts: part_107_license/weekly/week_04_sectional_charts.md
-      - Week 5 — Airspace and Authorization: part_107_license/weekly/week_05_airspace.md
-      - Week 6 — Operating Limits: part_107_license/weekly/week_06_operating_limits.md
-      - Week 8 — Reading a METAR: part_107_license/weekly/week_08_metar.md
-      - Week 9 — Weather and Performance: part_107_license/weekly/week_09_weather_performance.md
-      - Week 11 — Airports and TFRs: part_107_license/weekly/week_11_airports_tfrs.md
-      - Week 12 — Flying Over People: part_107_license/weekly/week_12_over_people.md
-      - Week 13 — Decision-Making: part_107_license/weekly/week_13_decision_making.md
-      - Week 14 — Emergencies and Remote ID: part_107_license/weekly/week_14_responsibilities.md
-
-  - Week 1 — Course Introduction:
-      - This Week: weeks/week_01.md
+  # Retired 2026-12-09: the Week N sections and docs/weeks/ "This Week" pages. The schedule page
+  # and the Canvas modules carry the week order; the nav groups pages by what they are, in course order.
+  - Readings:
       - Welcome to the Course: gen_reading/class_overview.md
       - TRUST Certificate (Required): gen_reading/trust_certificate.md
+      - Aerial Measurement Products: gen_reading/data_products.md
+      - Flight Basics: gen_reading/flight_basics.md
+      - Common Flight Issues: gen_reading/flight_issues.md
+      - Measurement Fundamentals: gen_reading/measurement_fundamentals.md
+      - Planning the Flight: gen_reading/mission_planning_sfm.md
+      - How Photos Become 3D: gen_reading/sfm_workflow.md
+      - Photo Metadata: gen_reading/metadata.md
+      - LiDAR Imaging: gen_reading/lidar.md
+      - Thermal Imaging: gen_reading/thermal.md
+      - Multispectral Imaging: gen_reading/multispectral.md
+      - FE Surveying Review: gen_reading/fe_surveying_review.md
 
-  - Week 2 — Drone Applications and Basic Flight:
-      - This Week: weeks/week_02.md
-      - Reading — Aerial Measurement Products: gen_reading/data_products.md
-      - Reading — Flight Basics: gen_reading/flight_basics.md
-      - Lab — Intro to Flying: labs/0_intro_to_flying.md
+  - Labs:
+      - Intro to Flying: labs/0_intro_to_flying.md
+      - Your First Orthomosaic: labs/first_orthomosaic.md
+      - Flight Checklist: labs/1_flight_checklist.md
+      - Measurements and Methods: labs/2_measurements_and_methods.md
+      - Rock Canyon 1 — Creating Flight Plans: labs/3_creating_flight_plans.md
+      - Rock Canyon 2 — Flight: labs/4_rock_canyon_flight.md
+      - Rock Canyon 3 — Data Processing: labs/5_data_processing.md
+      - Answer Templates: answer_templates/index.md
 
-  - Week 3 — FAA Rules and Flight Practice:
-      - This Week: weeks/week_03.md
-      - Reading — FAA Part 107 Overview: part_107_license/faa_exam_planning_and_overview.md
-      - Reading — Common Flight Issues: gen_reading/flight_issues.md
-      - Lab — Flight Practice: labs/flight_practice.md
-
-  - Week 4 — QGIS and Pre-Flight Procedures:
-      - This Week: weeks/week_04.md
-      - Reading — Using QGIS: software/qgis_measurements.md
-      - Lab — Flight Checklist: labs/1_flight_checklist.md
-
-  - Week 5 — Measurements and Field Practice:
-      - This Week: weeks/week_05.md
-      - Reading — Measurement Fundamentals: gen_reading/measurement_fundamentals.md
-      - Lab — Measurements and Methods: labs/2_measurements_and_methods.md
-
-  - Week 6 — Mission Planning:
-      - This Week: weeks/week_06.md
-      - Reading — Planning the Flight: gen_reading/mission_planning_sfm.md
-      - Lab — Creating Flight Plans: labs/3_creating_flight_plans.md
-
-  - Week 7 — Photogrammetry and Flight Operations:
-      - This Week: weeks/week_07.md
-      - Reading — How Photos Become 3D: gen_reading/sfm_workflow.md
-      - Reading — Photo Metadata: gen_reading/metadata.md
-      - Reading — Bentley iTwin: software/bentley_itwin.md
-      - Lab — Rock Canyon Park Flight: labs/4_rock_canyon_flight.md
-
-  - Week 8 — Advanced Sensors and Data Processing:
-      - This Week: weeks/week_08.md
-      - Reading — LiDAR Imaging: gen_reading/lidar.md
-      - Reading — Thermal Imaging: gen_reading/thermal.md
-      - Reading — Multispectral Imaging: gen_reading/multispectral.md
-      - Lab — Data Processing: labs/5_data_processing.md
-
-  - Week 9 — Part 107 Exam Preparation:
-      - This Week: weeks/week_09.md
+  - Part 107:
+      - FAA Part 107 Overview: part_107_license/faa_exam_planning_and_overview.md
+      - Part 107 Every Week:
+          - Overview: part_107_license/weekly/index.md
+          - Week 2 — Which Rules Apply: part_107_license/weekly/week_02_which_rules.md
+          - Week 4 — Sectional Charts: part_107_license/weekly/week_04_sectional_charts.md
+          - Week 5 — Airspace and Authorization: part_107_license/weekly/week_05_airspace.md
+          - Week 6 — Operating Limits: part_107_license/weekly/week_06_operating_limits.md
+          - Week 8 — Reading a METAR: part_107_license/weekly/week_08_metar.md
+          - Week 9 — Weather and Performance: part_107_license/weekly/week_09_weather_performance.md
+          - Week 10 — Airports and TFRs: part_107_license/weekly/week_11_airports_tfrs.md
+          - Week 12 — Flying Over People: part_107_license/weekly/week_12_over_people.md
+          - Week 13 — Decision-Making: part_107_license/weekly/week_13_decision_making.md
+          - Week 14 — Emergencies and Remote ID: part_107_license/weekly/week_14_responsibilities.md
       - Knowledge Review: part_107_license/part_107_knowledge_review.md
       - Study Resources: part_107_license/part_107_resources.md
+      - Studying for the Exam: labs/6_part_107_studying.md
       - Mini Practice Exam: part_107_license/mini_exam.md
       - Full Practice Exam (60 Q): part_107_license/60_question_exam.md
-      - Lab — Part 107 Studying: labs/6_part_107_studying.md
 
-  - FE Surveying Review:
-      - Review Slides and Homework: gen_reading/fe_surveying_review.md
+  - Software:
+      - Using QGIS: software/qgis_measurements.md
+      - Bentley iTwin: software/bentley_itwin.md
+      - Thermal Quick Mosaic: software/thermal_quick_mosaic.md
+      - Thermal Mosaic in iTwin: software/thermal_itwin.md
 
-  - Weeks 10-15 — Final Project Planning:
+  - Final Project:
       - Final Weeks Schedule: final_project/schedule.md
       - Project Overview: final_project/overview.md
       - Example Projects: final_project/project_ideas.md
       - Project Proposal: final_project/proposal.md
       - Flight and Data Processing: final_project/flight_and_data_processing.md
-      - Thermal Quick Mosaic: software/thermal_quick_mosaic.md
-      - Thermal Mosaic in iTwin: software/thermal_itwin.md
       - Project Presentation: final_project/presentation.md
       - Final Report (Technical Memo): final_project/report.md
       - Example Technical Memo: final_project/example_memo.md
 
-  - Reference:
-      - Lecture Slides: class_resources/lecture_slides.md
-      - Flight Checklists:
-          - Overview: class_resources/flight_check_list/index.md
-          - Pre-Flight: class_resources/flight_check_list/pre_flight/pre_general.md
-          - Post-Flight: class_resources/flight_check_list/post_flight/post_general.md
-      - Using QGIS: software/qgis_measurements.md
-      - Bentley iTwin: software/bentley_itwin.md
-      - Thermal Quick Mosaic: software/thermal_quick_mosaic.md
-      - Thermal Mosaic in iTwin: software/thermal_itwin.md
-      - Photo Metadata: gen_reading/metadata.md
-      - Aerial Measurement Products: gen_reading/data_products.md
-      - Common Flight Issues: gen_reading/flight_issues.md
+  - Flight Checklists:
+      - Overview: class_resources/flight_check_list/index.md
+      - Pre-Flight: class_resources/flight_check_list/pre_flight/pre_general.md
+      - Post-Flight: class_resources/flight_check_list/post_flight/post_general.md

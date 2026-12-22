@@ -361,8 +361,8 @@ must never fly over or into.*
 
 !!! warning "Course work counts as a business purpose"
     Flying for a class project, research, or anything a client might pay for falls under Part 107,
-    not the recreational rules, even when nobody is paying you. [Week 3](../weeks/week_03.md) covers
-    the certificate and the exam in full.
+    not the recreational rules, even when nobody is paying you. The [FAA Part 107 Overview](../part_107_license/faa_exam_planning_and_overview.md)
+    covers the certificate and the exam in full.
 
 [The FAA Part 107 Overview page covers all of this in detail](../part_107_license/faa_exam_planning_and_overview.md),
 including airspace, weather, and the Part 107 exam itself.

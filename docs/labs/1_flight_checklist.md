@@ -1,12 +1,16 @@
 # Flight Checklist Lab
 
-## Key Takeaways
-
-1. Flight checklists help reduce human error and ensure important safety and operational steps are not forgotten.
-2. Drone operations can generally be organized into **pre-flight, during-flight, and post-flight** procedures.
-3. A checklist should be adapted based on the drone, equipment, environment, and type of mission being performed.
-4. Pilots should be familiar with their aircraft and supporting equipment before beginning a flight.
-5. Consistent procedures help make drone operations safer, more efficient, and more repeatable.
+!!! abstract "Key Takeaways"
+    - **Week 4 lab, EB B122.** In three small groups, each with its own TA, you **set up and take down the class drones yourselves**,
+      reading the class checklists aloud as you go. Next week (Week 5) you fly them for the first time.
+    - Flight checklists reduce human error. Drone operations divide into **pre-flight, during-flight
+      and post-flight** procedures, plus a short **emergency** list.
+    - A checklist is adapted to the drone, the equipment, the site and the mission.
+    - No reading is required before the lab. A TA spends the first 10 minutes on checklists; the rest
+      of the lab is setting up and taking down drones. The sections below are there for reference and
+      for the homework.
+    - Homework: your own generic pre-flight, during-flight and post-flight checklists, due one week
+      after your lab.
 
 ---
 
@@ -28,9 +32,10 @@ Although many checklist items apply to almost every drone operation, the exact c
 
 For example, a small training drone may only require a basic aircraft inspection, battery check, controller connection, and flight-area inspection. A professional mapping drone may require additional checks involving GPS, RTK corrections, camera settings, storage media, mission planning, and other supporting equipment.
 
-During this lab, you will examine several of the drone systems and related equipment that will be used throughout the course. The instructor and TAs will demonstrate how the different systems are stored, assembled, prepared, and powered on.
+During this lab, you will set up, power on, power down and pack away the drone systems used in
+the course yourself, in a small group with a TA, using the class checklists.
 
-As you examine the different aircraft, pay attention to which procedures are common between systems and which procedures are specific to a particular drone.
+As you work with the different aircraft, pay attention to which procedures are common between systems and which procedures are specific to a particular drone.
 
 This will help you begin developing a general flight procedure that can later be adapted to different aircraft and missions.
 
@@ -45,7 +50,7 @@ By completing this lab, students will:
 3. Recognize common checklist items that apply to most drone operations.
 4. Explain why checklist procedures may change between different aircraft and missions.
 5. Identify the major components and supporting equipment used with the drone systems in the course.
-6. Become familiar with the basic setup and shutdown procedures for different drone systems.
+6. Set up, power on, power down and pack away a class drone system using a written checklist.
 7. Develop a generic flight checklist that can be adapted for future drone operations.
 8. Describe how a pilot should respond to common in-flight emergencies.
 9. Judge whether a checklist item is specific enough to be useful, and rewrite it if it is not.
@@ -65,16 +70,25 @@ By completing this lab, students will:
 
 ---
 
-## Lab Overview
+## How the Lab Runs
 
-This lab will focus on two main topics:
+The lab is 50 minutes in EB B122. The lab time splits into **three groups of about four**, one per
+TA. Each TA runs a **station** with one of the class drone systems. Groups rotate, so everyone sets
+up and takes down all three systems. Within your group you work in pairs, reader and doer (see
+[Set Up and Take Down](#set-up-and-take-down)).
 
-1. **Flight Checklists**
-2. **Drone Systems and Equipment**
+| Time | What you do |
+|---|---|
+| 0–10 min | **Checklist talk,** everyone together. A TA explains pre-flight, during-flight, post-flight and emergency checklists (summarized in [Flight Checklist Structure](#flight-checklist-structure)) and walks through the class [Pre-Flight](../class_resources/flight_check_list/pre_flight/pre_general.md) and [Post-Flight](../class_resources/flight_check_list/post_flight/post_general.md) checklists. |
+| 10–22 min | **Station 1:** set up and take down your group's first drone system with your station's TA. |
+| 22–34 min | **Station 2:** rotate to the next TA and drone system. Reader and doer switch roles. |
+| 34–46 min | **Station 3:** rotate again. Switch roles again. |
+| 46–50 min | Each TA checks their station: everything packed, batteries counted, anything that went wrong written down. |
 
-During the first portion of the lab, we will discuss how drone operations can be organized into pre-flight, during-flight, and post-flight procedures.
-
-We will then examine several of the drone systems and supporting equipment that will be used throughout the course. The instructor and TAs will demonstrate how each system is stored, assembled, prepared for flight, and packed away after use.
+!!! warning "No flying unless a TA says so"
+    Today you power the drones on and off, but you do not fly them. Your first flights are in the
+    [Week 5 lab](2_measurements_and_methods.md). If there is time at the end and a TA is the pilot in
+    charge, a TA may let each student launch, hover and land once in the lab's flying area.
 
 Throughout the lab, pay attention to which procedures are common between the different drone systems and which procedures are unique to a particular aircraft or mission.
 
@@ -254,43 +268,49 @@ A mapping or survey drone may require additional checks such as:
 
 ---
 
-## Drone Systems and Equipment
+## Set Up and Take Down
 
-During this portion of the lab, the instructor and TAs will introduce the different drone systems that will be used throughout the course.
+This is the lab activity, done at each of the three stations. Within your group, work in pairs using **challenge and response**, the way flight crews do:
+the **reader** reads one checklist item aloud, the **doer** does it and answers ("props checked,
+no damage"), and only then does the reader move to the next item. Nobody skips ahead.
 
-For each drone system, you will examine the aircraft and its supporting equipment.
+### At each station: set up
 
-This may include:
+1. Open the case and identify every part of the system: aircraft, controller, batteries, chargers,
+   propellers, storage card, cables, and any tablet, landing pad or positioning equipment.
+2. Work through the class [Pre-Flight checklist](../class_resources/flight_check_list/pre_flight/pre_general.md):
+   inspect the aircraft and propellers, check and install a battery, unfold or attach what needs it,
+   remove the gimbal cover, check the storage card, and prepare the controller.
+3. Power on in the order the checklist gives (for most class drones: controller first, then
+   aircraft). Confirm the controller connects to **your** drone and shows battery, GPS and camera status.
+4. Stop at the point where the next step would be arming the motors. **Do not start the motors.**
+   Ask your station's TA to check your setup.
 
-* Aircraft
-* Controller
-* Batteries
-* Battery chargers
-* Propellers
-* Cameras or sensors
-* SD cards or other storage media
-* Tablets or mobile devices
-* Cables and adapters
-* Landing pads
-* RTK equipment
-* Base stations
-* Carrying cases
-* Other aircraft-specific equipment
+### At each station: take down
 
-For each system, the instructor or TA will demonstrate the general setup process.
+5. Work through the class [Post-Flight checklist](../class_resources/flight_check_list/post_flight/post_general.md):
+   power down in the order it gives (for most class drones: aircraft first, then controller),
+   remove the battery, refit the gimbal cover, and fold or remove the propellers.
+6. Pack everything back in the case. Count the batteries and the storage card.
+
+### Rotate
+
+7. Move to the next station and switch roles (reader becomes doer). At each new drone system, note
+   what was the same as the last one and what was different. You will use these notes in the homework.
+
+!!! note "Write down anything the checklist missed"
+    If you had to do something the class checklist does not say, or a step was unclear, write it
+    down. Those notes make your own checklist (the homework) better than the class one.
 
 Pay attention to:
 
-1. How the aircraft is stored
-2. How the aircraft is removed from its case
-3. What components must be installed or unfolded
-4. How batteries are installed
-5. How the controller is prepared
-6. How the aircraft and controller are connected
-7. What software or mobile device is required
-8. What equipment is unique to that aircraft
-9. How the system is powered down
-10. How the equipment is packed away after use
+1. How the aircraft is stored and removed from its case
+2. What components must be installed or unfolded
+3. How batteries are installed
+4. How the controller is prepared and connected to the aircraft
+5. What software or mobile device is required
+6. What equipment is unique to that aircraft
+7. How the system is powered down and packed away
 
 !!! note "Become Familiar With the Equipment"
     Before operating any drone, you should understand what equipment belongs with that system and how it is properly assembled, powered on, powered down, and stored.
@@ -348,17 +368,23 @@ Before leaving the lab, consider the following questions:
 * Which pre-flight items would apply to almost every drone?
 * What should a pilot continue monitoring while the aircraft is flying?
 * Why is a post-flight checklist important?
-* What differences did you notice between the drone systems shown during the lab?
+* What differences did you notice between the drone systems you set up during the lab?
 * What equipment was unique to certain aircraft?
 * Why might the checklist change depending on the mission even when using the same drone?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
+You will answer these questions in this lab's answer template (see [Homework](#homework)).
 
 ---
 
 ## Homework
 
-Complete the following assignment after the lab. You will complete the questions in the Learning Suite quiz associated with this lab. The assignment is due before the next lab session.
+Complete the following assignment after the lab. It is due one week after your lab.
+
+!!! success "Download the answer template"
+    [**Download W04_Lab_Pre_Flight_Checklist.docx**](../answer_templates/W04_Lab_Pre_Flight_Checklist.docx)
+
+    Answer in the box under each question, then upload the file (Word or PDF) to this lab's Canvas assignment. Attach your checklist files to the same submission.
+
 
 ### Create a Generic Drone Flight Checklist
 
@@ -438,7 +464,9 @@ Your checklist should:
 
 Next: [Week 5 lab — Measurements and Methods](2_measurements_and_methods.md).
 
-In the next lab, you will begin looking at how drones can be used as a measurement tool.
+In the next lab, you **fly a class drone for the first time**: launch, fly a square, and land, using
+the checklists you practiced today. You will also begin looking at how drones can be used as a
+measurement tool.
 
 You will compare several different methods for measuring distance and area, including:
 
