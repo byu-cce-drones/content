@@ -283,7 +283,7 @@ Stored inside the image file. Right-click, Properties, Details to see it.
 
 ## Create your Bentley account
 
-Before the processing lab. Learning Suite has the link.
+Part of the [Week 1 Setup](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/class_resources/week1_setup/). If yours is not working yet, fix it before the processing lab.
 
 - [Lab deck: Bentley iTwin Capture Modeler](bentley_itwin.html)
 - [Bentley iTwin](../software/bentley_itwin.md)

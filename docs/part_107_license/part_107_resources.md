@@ -96,7 +96,7 @@ Every link on this page, one line each. What each is and which overlap is explai
 - [PSI free UAG sample test](https://faa.psiexams.com/){target='_blank'} — Exam Resources → Unmanned Aircraft Systems → UAG; the live format.
 - [72 Practice Questions — J. Rupprecht](https://jrupprechtlaw.com/part-107-knowledge-test/){target='_blank'} — answers explained; current to 2026.
 - [King Schools free practice test](https://free-faa-exam.kingschools.com/drone-pilot){target='_blank'} — timed sets, no account; only the first explanation is free.
-- Course practice exams: [mini](mini_exam.md) and [60-question](60_question_exam.md) here; the graded practice test is in Learning Suite (Week 9 lab).
+- Course practice exams: [mini](mini_exam.md) and [60-question](60_question_exam.md) here; the graded practice test is on Canvas and opens Thu Mar 18.
 
 ---
 

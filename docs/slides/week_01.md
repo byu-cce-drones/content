@@ -104,21 +104,21 @@ Most accuracy went to the most expensive tool, least to the cheapest — the dro
 
 Required before Week 2's flying lab. Free, about 30 minutes, you cannot fail it.
 
-<p class="caption">Download your certificate and submit it in Learning Suite.</p>
+<p class="caption">Download your certificate and submit it on Canvas by Tue Jan 12, 8:00 AM.</p>
 
 ---
 
 ## How the site works
 
-The left nav is organized by week. Each week has a "This Week" page like this one.
+This site is the textbook. The left nav is organized by topic; the class schedule lists what goes with each week.
 
-Due dates are not on this site — see Learning Suite.
+Quizzes, turn-ins and due dates are on Canvas.
 
 ---
 
 ## Before next week
 
 - Read [Welcome to Drone Measurements](../gen_reading/class_overview.md)
-- Take the syllabus quiz in Learning Suite
+- Take the syllabus quiz on Canvas
 - Earn your TRUST certificate
 - Week 2 is the first flying lab

@@ -71,7 +71,7 @@ The question decides the drone, the altitude, the pattern — and the measuremen
 
 <!--
 Weights: proposal 2.5 %, flight and processing 5 %, presentation 2.5 %, memo 5 % — 15 % of the course.
-Nothing in the project can be turned in late. Learning Suite has the official dates.
+Late work follows the syllabus; nothing is accepted after Wed Apr 14. Canvas has the official dates.
 -->
 
 ---

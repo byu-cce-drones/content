@@ -600,5 +600,5 @@ FAA sample question, adapted (Figure 2). Pairs 2 min. Calculator allowed.
 ## What to do Thursday
 
 - **Part 107 study lab:** [Part 107 Studying](../labs/6_part_107_studying.md)
-- The **practice exam** opens this week — see Learning Suite
+- The graded **practice test** is on Canvas and opens Thu Mar 18
 - Practice: [Mini Practice Exam](../part_107_license/mini_exam.md) · [Full Practice Exam](../part_107_license/60_question_exam.md)

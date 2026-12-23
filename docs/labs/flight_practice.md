@@ -356,14 +356,12 @@ Before leaving the lab, think about the following questions:
 * A mapping flight has to hold a set altitude and a set path for the whole flight to produce usable
   data. Which part of today's lab would be hardest to do that carefully for ten minutes straight?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
-
 ---
 
 ## Homework
 
-Complete the following assignment after the lab. You will submit your answers in the Learning Suite
-quiz associated with this lab.
+This lab is not on the Winter 2027 schedule, so there is nothing to turn in. The exercises below are
+good practice on your own.
 
 ### Part 1 — Course Sketch and Control Plan
 

@@ -20,7 +20,7 @@
     your way around each one, and used it to answer a question. When you study on your own next
     week, you will not be lost.
 
-    A TA leads the session. You work in **pairs** and turn in one Resource Passport per pair.
+    A TA leads the session. You work in **pairs** and fill in one Resource Passport per pair.
 
 !!! note "Before this lab, read"
     - [Knowledge Review](../part_107_license/part_107_knowledge_review.md) — the test at a glance,
@@ -103,7 +103,7 @@ Five parts, in pairs, with a TA leading. Each part sends you into a different ki
 | 3 — Look-it-up race | 20 | Ten rule questions, each answered with where it is written |
 | 4 — Today's real weather | 15 | Pull the live METAR for Provo, decode it, decide go or no-go |
 | 5 — My study plan | 15 | Pick your two weakest areas and plan the next two weeks |
-| Wrap-up | 5 | Where the graded practice exam is in Learning Suite and when it closes |
+| Wrap-up | 5 | Where the graded practice test is on Canvas and when it closes |
 | **Total** | **110** | |
 
 If the room runs long, Part 3 is the one that gets shortened; Part 5 is not skipped.
@@ -116,13 +116,12 @@ with the questions already filled in and blank cells for your answers and source
 !!! success "Download the Resource Passport"
     [**Download lab06_resource_passport.xlsx**](files/lab06_resource_passport.xlsx)
 
-    Opens in Excel or Google Sheets. One copy per pair; put both names on the first sheet. Upload the
-    finished file to the Learning Suite assignment for this lab at the end of the session.
+    Opens in Excel or Google Sheets. One copy per pair; put both names on the first sheet. Keep the
+    finished file: it is your study guide, and there is nothing to turn in.
 
-!!! note "If the graded practice exam is open"
-    The graded Part 107 practice exam is worth 10 % of the course grade and is taken in Learning
-    Suite. Whether it opens during this lab or after it is set in Learning Suite, not here. **If it is
-    open, start it after Part 5**, once your Passport is turned in. See Learning Suite for the dates.
+!!! note "The graded practice test"
+    The graded Part 107 practice test is worth 10 % of the course grade and is taken on Canvas, which
+    has its opening and closing dates. **Start it after Part 5**, once your Passport is finished.
 
 ---
 
@@ -266,7 +265,7 @@ reading does, with its own source links.
     | 9 | When is a drone under 0.55 lb exempt from registration? |
     | 10 | On a BYU home football game day, how far from the stadium and for how long is drone flight prohibited? |
 
-??? question "Learning Suite Question"
+??? question "Check Yourself"
     Which of the ten took longest to find, and what finally led you to it: the table of contents, a
     search, or the course reading? That route is the one to remember for the test.
 
@@ -320,7 +319,7 @@ Provo Municipal Airport, a few miles from campus.
 ### Part 5 — My Study Plan
 
 The last part is individual: each of you fills in your own plan on the Passport's last sheet (one
-pair, one file; put both plans in, one below the other, or each partner uploads their own copy with
+pair, one file; put both plans in, one below the other, or each partner keeps their own copy with
 the plan filled in).
 
 1. Look at the test areas and their weights on the [Drill by topic](../part_107_license/part_107_resources.md#drill-by-topic)
@@ -334,12 +333,12 @@ the plan filled in).
    "supplement Figures 20–23 with the legend", "Mr. Mig, Load Factor (7 min)". Give your weakest two
    areas extra days.
 4. Put real dates in the Date column, working back from your test date if you have one, or from the
-   graded practice exam's closing date in Learning Suite if you do not.
+   graded practice test's closing date on Canvas if you do not.
 
 The TA checks each plan for one thing: that every day names a resource you could open right now.
 "Study charts" is sent back.
 
-??? question "Learning Suite Question"
+??? question "Check Yourself"
     What are your two weakest areas, and which single resource will you open first for each?
 
 ---
@@ -355,14 +354,11 @@ Before leaving the lab, think about the following questions:
 * Today's METAR gave one go / no-go answer. What single change in it — a cloud layer, a gust, a TFR
   — would have flipped your decision, and at what value?
 
-You will be asked to answer these questions in the Learning Suite quiz associated with this lab.
-
 ---
 
 ## Homework
 
-Complete the questions associated with this lab in Learning Suite, and turn in your pair's Resource
-Passport if you have not already.
+Nothing from this lab is turned in. Use these steps to keep studying.
 
 1. **Finish the study plan** from Part 5 if you ran out of time, and start day 1.
 2. **Take one full practice set under time** — two minutes a question. Either the
@@ -370,7 +366,7 @@ Passport if you have not already.
    Unmanned Aircraft Systems → UAG; it is in the format of the real test) or the course
    [mini](../part_107_license/mini_exam.md) and [60-question](../part_107_license/60_question_exam.md)
    practice exams. Log every miss by test area; that log is what next week's studying is for.
-3. **The graded practice exam** is in Learning Suite and is worth 10 % of the course grade. Its
+3. **The graded practice test** is on Canvas and is worth 10 % of the course grade. Its
    opening and closing dates are set there. If it opened during the lab, you have already started
    it; if not, start it when it opens, after at least one timed practice set.
 

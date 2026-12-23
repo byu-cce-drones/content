@@ -3,9 +3,9 @@
 !!! abstract "Key Takeaways"
     - This section is for the people who build the site, not the students who read it. It is still
       public — write nothing here you would not want a student to see.
-    - The site is organized by week, matching the Learning Suite schedule. Each week has a "This
-      Week" index page, plus the readings and lab for that week.
-    - A page's URL never changes even when the navigation around it does, because Learning Suite
+    - The site is organized by topic, like a textbook. The schedule page and the weekly Canvas
+      modules put the pages in week order.
+    - A page's URL never changes even when the navigation around it does, because Canvas
       links directly to pages. Moving a file breaks links; reorganizing the nav does not.
     - Planning documents, the backlog, and session notes live in `planning/` on GitHub, not on the
       published site.

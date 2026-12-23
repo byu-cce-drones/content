@@ -203,7 +203,7 @@ Due **one week after you fly**. Most of the points are for **output**.
 | Raw data shared: every original photo | 10 |
 | **Total** | **50** |
 
-Products and screenshots go to Learning Suite; raw photos go to the class shared folder.
+Products and screenshots go to Canvas; raw photos go to the class shared folder.
 
 ---
 

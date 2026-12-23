@@ -28,7 +28,7 @@ TRUST certificate. The first flying lab is Week 2.
 1. Pick any FAA-approved test administrator — they all give the same test.
 2. Work through the reading and the questions. About 30 minutes.
 3. Download the completion certificate as a PDF.
-4. Submit it to the TRUST Certificate assignment in Learning Suite.
+4. Submit it to the W1 · TRUST Certificate assignment on Canvas.
 
 ---
 
@@ -43,9 +43,9 @@ Download the PDF, email it to yourself, and keep a copy on your phone.
 
 ## Where to submit
 
-Upload the PDF to the **TRUST Certificate** assignment in Learning Suite.
+Upload the PDF to the **W1 · TRUST Certificate** assignment on Canvas.
 
-<p class="caption">Deadline: before the Week 2 flying lab. No certificate, no flying.</p>
+<p class="caption">Deadline: Tue Jan 12, 8:00 AM. No certificate, no flying.</p>
 
 ---
 
