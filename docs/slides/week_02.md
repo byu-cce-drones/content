@@ -199,7 +199,7 @@ Button press, low battery, or lost signal — all three trigger the same flight.
 
 ---
 
-## Thursday: Lab — Intro to Flying
+## This week's lab — Intro to Flying
 
 Holy Stone mini drones, indoors. No TRUST certificate, no flying.
 
@@ -214,6 +214,6 @@ Holy Stone mini drones, indoors. No TRUST certificate, no flying.
 
 ## Before next week
 
-- Read [FAA Part 107 Overview](../part_107_license/faa_exam_planning_and_overview.md)
-- Read [Common Flight Issues](../gen_reading/flight_issues.md)
-- Week 3 lab: Flight Practice — you calibrate the drone yourself
+- Read [How Photos Become 3D](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/sfm_workflow/)
+- Read [Common Flight Issues](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/flight_issues/)
+- Week 3 lab: [Your First Orthomosaic](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/first_orthomosaic/) in CTB 250. **Bring a laptop** and have your Bentley account working

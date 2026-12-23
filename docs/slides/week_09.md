@@ -9,11 +9,11 @@ paginate: true
 
 # Passing the Part 107 Test
 
-## Week 9 — Tuesday Lecture
+## Week 11 — Tuesday Lecture
 
 <!--
 Format for every question slide today: groups of 2–3, then one group answers and the class discusses. Questions marked "FAA sample" are adapted from the FAA's published UAG sample question set (public domain), keeping its answer choices; the others are written for this course in the same style.
-Slides tagged "Seen in Week 3" are review.
+Slides tagged "Seen in Week 8" are review.
 -->
 
 ---
@@ -48,7 +48,7 @@ th, td { padding: 4px 12px; }
 | 4 | Matt Kendall's full video review (2024) | The one recent full review; watch one, not four | 2 h |
 | 5 | FAA sample questions, then timed practice exams | Real test wording; log every miss by topic | 3 h |
 
-The full ranked list, a drill-by-topic table and every link: **Study Resources → Start here**. Thursday's lab walks you through finding each one.
+The full ranked list, a drill-by-topic table and every link: **Study Resources → Start here**. The Part 107 Studying page walks you through finding each one.
 
 <!--
 The ranking is the top of the Study Resources page (part_107_resources.md#the-top-8-ranked). Older material (FAA study guide 2016, some videos from 2017-2018) predates the 2021 rules on night, people and Remote ID: use it for charts and weather, not rules.
@@ -96,7 +96,7 @@ Point at the red 2, then at the airport symbol and its label block (elevation, r
 
 <!-- _class: prompt -->
 
-# Rapid round — seen in Week 3
+# Rapid round — seen in Week 8
 
 <style scoped>
 ol { text-align: left; display: inline-block; font-size: 25px; }
@@ -135,7 +135,7 @@ Groups, 3 minutes for all six. Then read out answers fast.
 A) The remote pilot · B) The aircraft's manufacturer, accepted by the FAA · C) The owner, after registering
 
 <!--
-Groups 1 min, then class. Seen in Week 3.
+Groups 1 min, then class. Seen in Week 8.
 This is the most-missed item on the real test — about three in four people get it wrong.
 -->
 
@@ -157,7 +157,7 @@ This is the most-missed item on the real test — about three in four people get
 <p class="caption">The four categories on one page. The label on the aircraft tells you which one it is.</p>
 
 <!--
-Seen in Week 3. Walk the four cards left to right, then the amber strip: the manufacturer declares, the FAA accepts, the pilot checks the label.
+Seen in Week 8. Walk the four cards left to right, then the amber strip: the manufacturer declares, the FAA accepts, the pilot checks the label.
 -->
 
 ---
@@ -593,12 +593,13 @@ FAA sample question, adapted (Figure 2). Pairs 2 min. Calculator allowed.
 - **Week 2:** charts every day — the supplement figures and the legend; the practice exams here
 - **Day before:** the traps list; sleep
 - Free: FAA sample questions · AC 107-2A · the Pilot's Handbook of Aeronautical Knowledge · PSI's sample test
-- [Knowledge Review](../part_107_license/part_107_knowledge_review.md) · [Study Resources — Start here](../part_107_license/part_107_resources.md#start-here-how-to-study) · ranked list on slide 3
+- [Knowledge Review](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/part_107_license/part_107_knowledge_review/) · [Study Resources — Start here](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/part_107_license/part_107_resources/#start-here-how-to-study) · ranked list on slide 3
 
 ---
 
-## What to do Thursday
+## This week
 
-- **Part 107 study lab:** [Part 107 Studying](../labs/6_part_107_studying.md)
+- **Lab:** [Project Proposal](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/final_project/proposal/) review with a TA
+- **Study page:** [Part 107 Studying](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/6_part_107_studying/)
 - The graded **practice test** is on Canvas and opens Thu Mar 18
-- Practice: [Mini Practice Exam](../part_107_license/mini_exam.md) · [Full Practice Exam](../part_107_license/60_question_exam.md)
+- Practice: [Mini Practice Exam](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/part_107_license/mini_exam/) · [Full Practice Exam](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/part_107_license/60_question_exam/)

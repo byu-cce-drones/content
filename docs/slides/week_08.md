@@ -9,7 +9,7 @@ paginate: true
 
 # Beyond the Camera
 
-## Week 8 — Tuesday Lecture
+## Week 9 — Tuesday Lecture
 
 <!--
 Format for every question slide today: groups of 2–3 talk for the time given, then one group answers and the class discusses. Not a quiz. Reveal on the next slide.
@@ -25,7 +25,7 @@ A) Where is the ground under those trees? · B) Is the roof insulation wet? · C
 
 <!--
 Groups 1.5 min, then class.
-Likely answer: A, because Week 7 showed DTMs and students assume software can strip trees anywhere.
+Likely answer: A, because Week 3 showed DTMs and students assume software can strip trees anywhere.
 Follow-up: "What would you need to see the ground under a tree?"
 -->
 
@@ -394,7 +394,7 @@ Likely answer: A. Students over-apply "ratios cancel the lighting".
 
 | Sensor | What processing adds | You get |
 |---|---|---|
-| RGB | The Week 7 pipeline | Orthophoto, DSM, mesh |
+| RGB | The Week 3 pipeline | Orthophoto, DSM, mesh |
 | LiDAR | Classify every point; keep the ground | DTM under vegetation |
 | Thermal | Keep the radiometric file; set emissivity | Surface temperatures |
 | Multispectral | Light sensor and panel; reflectance; index | NDVI you can compare |
@@ -495,9 +495,9 @@ Each group takes all four; one group reports each.
 
 ---
 
-## What to do Thursday
+## This week's lab
 
-- **Data Processing lab:** [Data Processing](../labs/5_data_processing.md)
+- **Data Processing lab, in CB 308:** [Data Processing](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/5_data_processing/)
 - Bring the photos your team flew at Rock Canyon
 - Lab slides: [Bentley iTwin Capture Modeler](bentley_itwin.html)
-- Readings for reference: [LiDAR](../gen_reading/lidar.md) · [Thermal](../gen_reading/thermal.md) · [Multispectral](../gen_reading/multispectral.md)
+- Readings for reference: [LiDAR](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/lidar/) · [Thermal](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/thermal/) · [Multispectral](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/multispectral/)

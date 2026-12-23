@@ -6,6 +6,7 @@
       project.
     - **Give the drone's SD card back to a TA.** A group that does not return it gets **0** on this
       whole turn-in, whatever else it turns in.
+    - This is the only project turn-in that can be late, and only after you **talk with a TA** about it.
     - Most of the points are for **output**: processed products uploaded and raw data shared.
     - Be at **EB B122** by the start of your trip. The trip leaves on time, with or without you.
     - Have your permissions in hand before flight day. If you need LAANC, work it out with a TA

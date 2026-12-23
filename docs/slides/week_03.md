@@ -9,11 +9,11 @@ paginate: true
 
 # FAA Rules for Drone Pilots
 
-## Week 3 — Tuesday Lecture
+## Week 8 — Tuesday Lecture
 
 <!--
 Format for every question slide today: groups of 2–3 talk for the time given, then one group answers and the class discusses. Not a quiz. Reveal on the next slide.
-Regulations are 48 % of the Part 107 knowledge test, so today is exam preparation too. Week 9 reviews it.
+Regulations are 48 % of the Part 107 knowledge test, so today is exam preparation too. Week 11 reviews it.
 -->
 
 ---
@@ -305,7 +305,7 @@ Likely answers: "nobody", "the police", or "the NTSB".
 4. Apply in IACRA with your exam ID; the **TSA** checks your background
 5. Print the **temporary certificate**; the plastic card comes by mail
 
-Week 9 is all about passing that test.
+Week 11 is all about passing that test.
 
 ---
 
@@ -321,7 +321,7 @@ Week 9 is all about passing that test.
 - **Fly-away**: keep your eyes on it, warn people nearby, note where it goes
 - **Low battery**: land early; cold days drain batteries faster
 - **Battery fire or swelling**: don't fly it; move it outdoors onto a non-flammable surface
-- Details: [Common Flight Issues](../gen_reading/flight_issues.md)
+- Details: [Common Flight Issues](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/flight_issues/)
 
 ---
 
@@ -349,9 +349,10 @@ Likely answer: "Chase it." Running after a drone while looking up is how people 
 
 ---
 
-## What to do Thursday
+## This week's lab
 
-- **Flight Practice lab:** [Flight Practice](../labs/flight_practice.md) — Holy Stone mini drones, indoors
+- **Rock Canyon, Part 2:** [Rock Canyon Park Flight](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/4_rock_canyon_flight/), weather permitting
+- Fly the plan from your Week 6 lab
 - A TA is remote pilot in command for every class flight
-- Read before Thursday: [FAA Part 107 Overview](../part_107_license/faa_exam_planning_and_overview.md) · [Common Flight Issues](../gen_reading/flight_issues.md)
-- Week 9 returns to these rules as exam practice
+- Read before lab: [FAA Part 107 Overview](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/part_107_license/faa_exam_planning_and_overview/) · [Common Flight Issues](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/flight_issues/)
+- Week 11 returns to these rules as exam practice

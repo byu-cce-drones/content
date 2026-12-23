@@ -16,7 +16,7 @@ paginate: true
 ## Today
 
 - What a GIS is, and why an orthomosaic is a measuring instrument
-- Installing QGIS — before Thursday
+- Installing QGIS, if you have not yet
 - Loading an orthomosaic and checking the coordinate reference system
 - Two ways to measure: the quick one, and the one you can hand in
 
@@ -236,10 +236,8 @@ They agree to a quarter of a percent. If yours differ by a factor of thousands, 
 
 ---
 
-## Thursday
+## This week's lab and homework
 
-- **Install QGIS before lab** — the download is large and the lab Wi-Fi is not
-- Bring a laptop; the orthomosaic download is on the lab page
-- You will pace the lot, measure it in Google Maps, then measure it in QGIS — and compare all three
-
-[Measurements and Methods](../labs/2_measurements_and_methods.md) · [Using QGIS](../software/qgis_measurements.md)
+- **Lab:** [Flight Checklist](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/1_flight_checklist/) — set up and take down all three class drone systems
+- **QGIS practice:** open the orthomosaic you made in Week 3. Steps: [Using QGIS](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/software/qgis_measurements/)
+- **Next week:** you pace a lot, then measure it in Google Maps and QGIS, and compare all three

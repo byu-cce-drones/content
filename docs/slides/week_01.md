@@ -118,7 +118,7 @@ Quizzes, turn-ins and due dates are on Canvas.
 
 ## Before next week
 
-- Read [Welcome to Drone Measurements](../gen_reading/class_overview.md)
+- Read [Welcome to Drone Measurements](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/gen_reading/class_overview/)
 - Take the syllabus quiz on Canvas
 - Earn your TRUST certificate
 - Week 2 is the first flying lab

@@ -363,11 +363,10 @@ Your response should include important topics discussed during the lab, such as:
 
 ## Looking Ahead
 
-Next: [Week 3 lab — Flight Practice](flight_practice.md).
+Next: [Week 3 lab — Your First Orthomosaic](first_orthomosaic.md). Bring a laptop.
 
-In the next lab, you will build on the skills practiced today.
-
-The next lab will focus more heavily on:
+You will start a processing job on a class photo set. While it runs, you fly the mini drones again and
+build on today's skills:
 
 * Controlled hovering
 * Maintaining altitude

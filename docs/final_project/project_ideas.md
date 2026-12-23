@@ -80,7 +80,7 @@ Map an area beside a trailhead or park and measure how many stalls would fit.
 
 ## Quick projects near campus
 
-New for fall 2026. Each one is walkable from EB, needs one battery, and takes about 30 minutes on
+Each one is walkable from EB, needs one battery, and takes about 30 minutes on
 site, so it fits a 50-minute trip with room to spare. The sites are left generic on purpose: your
 proposal names the exact one. If a project needs a second flight on another day, arrange it with the
 TAs.

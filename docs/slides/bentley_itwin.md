@@ -160,6 +160,6 @@ What happened on the flight?
 
 ## What to turn in
 
-The lab page has the deliverables: [Data Processing](../labs/5_data_processing.md).
+The lab page has the deliverables: [Data Processing](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/5_data_processing/).
 
-Full written steps: [Bentley iTwin](../software/bentley_itwin.md).
+Full written steps: [Bentley iTwin](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/software/bentley_itwin/).

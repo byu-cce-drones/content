@@ -19,7 +19,7 @@ paginate: true
 - How high, how much overlap, what pattern, which way to point the camera
 - Getting the **sides** of a building into the frame
 - Hard constraints first, and flight time by hand
-- The class flight planner you will use Thursday
+- The class flight planner you will use in lab
 
 ---
 
@@ -29,7 +29,7 @@ paginate: true
 - Processing can only find what the camera saw, as sharply as it saw it
 - Planning decides the pixel size, the overlap, the pattern, and how long you are in the air
 
-Thursday you plan four missions in the class planner. Today is why the numbers are what they are.
+In lab you plan four missions in the class planner. Today is why the numbers are what they are.
 
 ---
 
@@ -137,7 +137,7 @@ A map of the roof is not a model of the building.
 
 ## Hard constraints first
 
-Thursday's missions each have one line you cannot cross:
+The lab missions each have one line you cannot cross:
 
 - **99 photos** — the DJI Fly limit
 - **12 minutes** of mapping time
@@ -220,11 +220,11 @@ Add a minute or two for turns and the climb. A 12-minute limit at 10 mph is **10
 - **Accuracy** is how close the map sits to the truth. Flying lower does not fix it
 - **Ground control points** tie the map to real coordinates. **Checkpoints**, held back, prove how close you got
 
-A 1 cm map can sit several metres from where it belongs and look perfect doing it. Week 7 is where you place the targets.
+A 1 cm map can sit several metres from where it belongs and look perfect doing it. Week 8 is where you place the targets.
 
 ---
 
-## What to do Thursday
+## This week's lab
 
 | Mission | The constraint that bites |
 |---|---|
@@ -233,4 +233,4 @@ A 1 cm map can sit several metres from where it belongs and look perfect doing i
 | Racing the sunset | 12 minutes, and the airport ceiling |
 | Rock Canyon Park (team) | Your drone, your controller, not flat |
 
-Fill in the [Mission Log](../labs/files/lab03_mission_log.xlsx) as you go. Lab page: [Creating Flight Plans](../labs/3_creating_flight_plans.md).
+Fill in the [Mission Log](../labs/files/lab03_mission_log.xlsx) as you go. Lab page: [Creating Flight Plans](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/3_creating_flight_plans/).

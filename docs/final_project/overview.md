@@ -64,9 +64,10 @@ exactly what to upload and the rubric it is graded on.
 | Technical Memo | One PDF |
 
 The week-by-week plan is on the [Final Weeks Schedule](schedule.md). Weights are from the
-[syllabus](../class_resources/syllabus.md). Late work follows the
-[syllabus late-work rule](../class_resources/syllabus.md#late-work), but nothing is accepted after
-Wed Apr 14, 11:59 PM, the day the memo is due.
+[syllabus](../class_resources/syllabus.md). **Only Flight and Data
+Processing can be turned in late, and only after you talk with a TA about it.** The proposal,
+presentation, and memo cannot be late. See the
+[syllabus late-work rule](../class_resources/syllabus.md#late-work).
 
 ---
 

@@ -11,7 +11,7 @@ paginate: true
 ## Week 10 — Tuesday Lecture
 
 <!--
-Introduces the project on Tue Nov 3. Every rule here is on the Final Project pages of the site; point students there for details. Leave the last 10 minutes for forming groups.
+Introduces the project in the Week 10 lecture. Project dates are TBD; Canvas will have them. Every rule here is on the Final Project pages of the site; point students there for details. Leave the last 10 minutes for forming groups.
 -->
 
 ---
@@ -41,13 +41,13 @@ table { font-size: 24px; }
 
 | # | Turn-in | Weight | Due |
 |---|---|---:|---|
-| 1 | Project Proposal | 2.5% | **Thu, Nov 5, 11:59 PM** |
-| 2 | Flight and Data Processing | 5% | One week after your flight |
-| 3 | Presentation | 2.5% | Slides Mon, Dec 7; present Dec 8 or 10 |
-| 4 | Technical Memo | 5% | Thu, Dec 10 |
+| 1 | Project Proposal | 2.5% | TBD |
+| 2 | Flight and Data Processing | 5% | One week after your flight (flight dates TBD) |
+| 3 | Presentation | 2.5% | TBD |
+| 4 | Technical Memo | 5% | TBD |
 | | **Total** | **15%** | |
 
-Final project work cannot be turned in late.
+Only **Flight and Data Processing** can be turned in late, and only after you talk with a TA about it. Dates will be on Canvas.
 
 ---
 
@@ -96,7 +96,7 @@ The first is a product. The second has a client, a decision, and a measurement. 
 
 ## Turn-in 1: the Proposal
 
-Due **Thursday, Nov 5 at 11:59 PM**. Thursday's lab is work time.
+Due date: **TBD**. A TA reviews it with you in the proposal lab.
 
 1. **Project and purpose:** who is the client, what will they decide?
 2. **Site:** map, why it fits, hazards
@@ -144,9 +144,9 @@ table { font-size: 23px; }
 </div>
 <div style="flex:1;">
 
-Two trips each flight lab: **8:00–8:50** and **9:00–9:50**.
+Your trip is your own **50-minute lab time**.
 
-The drone goes out again with the next trip.
+Another lab may need the drone right after you.
 
 **Plan for 40, not 50.** Wind, a pedestrian, or a battery swap will use the rest.
 
@@ -161,18 +161,15 @@ The drone goes out again with the next trip.
 table { font-size: 24px; }
 </style>
 
-| | 8:00–8:50 | 9:00–9:50 |
-|---|---|---|
-| Thu, Nov 12 | 3 groups | 2 groups |
-| Thu, Nov 19 | 2 groups | 2 groups |
+Flight dates: **TBD**. Each group flies **once, during its own lab time**, with its own TA.
 
-One of each drone per trip, so you sign up for a **drone on a trip**:
+There is one of each drone per lab time, so you sign up for a **drone in a flight week**:
 
 - **Mini:** regular photos. Use it unless you need the others.
 - **Thermal** (Autel): roofs, pavement, moisture
 - **Multispectral:** vegetation health (NDVI)
 
-Sign-up sheet is linked on the Project Overview. First come, first served.
+The TAs post the sign-up sheet on Canvas. First come, first served.
 
 ---
 
@@ -209,12 +206,12 @@ Products and screenshots go to Canvas; raw photos go to the class shared folder.
 
 ## Turn-ins 3 and 4
 
-**Presentation:** 12 minutes + 5 minutes of questions
+**Presentation:** 5 minutes + about 1 minute of questions
 
-- Slides due **Mon, Dec 7**. Present **Tue Dec 8** (3 groups) or **Thu Dec 10** (6 groups)
+- Slides due and presentation date: **TBD**
 - Both partners present. A student who does not present gets **0**.
 
-**Technical Memo:** due **Thu, Dec 10**
+**Technical Memo:** due date **TBD**
 
 - Written to a project manager who was not there
 - **One page of writing**, plus figures
@@ -224,16 +221,15 @@ Check one number against something measured another way. Not required, but it is
 
 ---
 
-## Attendance, Weeks 10–15
+## Attendance during the project
 
-<style scoped>
-table { font-size: 22px; }
-</style>
+| Taken | Only if your group flies | Only if your TA asks you to come |
+|---|---|---|
+| Every Tuesday lecture | Your flight lab | The make-up fly day |
+| The proposal lab | | |
+| Final presentations | | |
 
-| Taken | Only if your group flies | Optional | No class |
-|---|---|---|---|
-| Nov 3, 5, 10, 17 | Nov 12 | Nov 24 work day | Nov 26 |
-| Dec 1, 8, 10 | Nov 19 | Dec 3 work day | |
+Dates: **TBD**.
 
 ---
 
@@ -247,8 +243,8 @@ Pick a question and a site.
 
 Check the airspace.
 
-Proposal due **Thursday, 11:59 PM**.
+Proposal due date: **TBD**.
 
 <!--
-Have groups write their names and a one-line idea on the board or in Teams before they leave. Thursday's lab: TAs check sites and file LAANC requests.
+Have groups write their names and a one-line idea on the board or in Teams before they leave. In the proposal lab, TAs check sites and file LAANC requests.
 -->

@@ -9,7 +9,7 @@ paginate: true
 
 # How Photos Become 3D
 
-## Week 7 — Tuesday Lecture
+## Week 3 — Tuesday Lecture
 
 ---
 
@@ -283,16 +283,16 @@ Stored inside the image file. Right-click, Properties, Details to see it.
 
 ## Create your Bentley account
 
-Part of the [Week 1 Setup](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/class_resources/week1_setup/). If yours is not working yet, fix it before the processing lab.
+Part of the [Week 1 Setup](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/class_resources/week1_setup/). If yours is not working yet, fix it before this week's lab.
 
 - [Lab deck: Bentley iTwin Capture Modeler](bentley_itwin.html)
-- [Bentley iTwin](../software/bentley_itwin.md)
+- [Bentley iTwin](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/software/bentley_itwin/)
 
 ---
 
-## What to do Thursday
+## This week's lab
 
-- **Rock Canyon flight day:** [Rock Canyon Park Flight](../labs/4_rock_canyon_flight.md)
-- Fly the plan from the Week 6 lab
-- Bring back the photos — they become next week's model
-- Create your **Bentley account** before the processing lab
+- **Lab:** [Your First Orthomosaic](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/first_orthomosaic/), in **CTB 250**
+- Bring a **laptop** and a working **Bentley account**
+- Start a processing job on the class photos, then fly the mini drones while it runs
+- Next week you can open your orthomosaic in QGIS

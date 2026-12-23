@@ -16,13 +16,13 @@ paginate: true
 ## Today
 
 - What the project is, and what makes it engineering
-- Four turn-ins, two flight days, one 50-minute trip
+- Four turn-ins, one flight, one 50-minute trip
 - Permissions: airspace, property, people
 - Project ideas, old and new — including a 3D model of your own group
 - **Before you leave:** a partner and two candidate sites
 
 <!--
-Groups form today; the proposal is due Thursday night. Keep the lecture to about 40 minutes and leave 10 for pairing up and picking sites.
+Groups form today; project dates are TBD. Keep the lecture to about 40 minutes and leave 10 for pairing up and picking sites.
 -->
 
 ---
@@ -71,19 +71,19 @@ The question decides the drone, the altitude, the pattern — and the measuremen
 
 <!--
 Weights: proposal 2.5 %, flight and processing 5 %, presentation 2.5 %, memo 5 % — 15 % of the course.
-Late work follows the syllabus; nothing is accepted after Wed Apr 14. Canvas has the official dates.
+Only Flight and Data Processing can be late, and only after the group talks with a TA. Dates are TBD; Canvas will have them.
 -->
 
 ---
 
-## Groups and flight days
+## Groups and flights
 
 - **Groups of 2.** Same score for both, except the presentation: a student who does not present gets a zero
-- **Thu Nov 12** (5 groups) or **Thu Nov 19** (4 groups), trips at **8:00–8:50** or **9:00–9:50**
+- Flight dates: **TBD**. Each group flies once, during its own **50-minute lab time**
 - Meet at **EB B122**. The trip leaves on time — a partner who is late is left behind
-- Sign up for a **drone on a trip** on the sign-up sheet; first come, first served
+- Sign up for a **drone in a flight week** on the sign-up sheet; first come, first served
 - A second flight on another day can be arranged with the TAs, if your project needs one
-- No class on a flight day for the groups not flying
+- No lab in a flight week for the groups not flying
 
 ---
 
@@ -125,7 +125,7 @@ Plan for 40 and keep 10 for wind, a pedestrian, or a battery swap. Time your own
 
 ## Permissions are your job
 
-- **Airspace.** Most of campus is in Provo's **Class D**. Flying there needs **LAANC** authorization — Low Altitude Authorization and Notification Capability. A TA files it with you on Thursday, under their Part 107 certificate
+- **Airspace.** Most of campus is in Provo's **Class D**. Flying there needs **LAANC** authorization — Low Altitude Authorization and Notification Capability. A TA files it with you in the proposal lab, under their Part 107 certificate
 - **Property.** Private property, active construction sites and some campus areas need the owner's OK, in writing. An email is fine
 - **People and traffic.** Plan the flight so it never passes over people or moving cars
 
@@ -155,7 +155,7 @@ Three separate checks: airspace, property, people. The proposal names all three.
 
 ---
 
-## The proposal — due Thursday 11:59 PM
+## The proposal — due date TBD
 
 About one page, plus the flight-plan screenshot and Mission Log:
 
@@ -310,7 +310,7 @@ Follow-up: what does a thin pole look like from straight above?
 
 - Cold November morning, before the sun reaches the roof: the building has heated all night, so a warm patch is heat leaking out — wet insulation, a gap, an unsealed vent
 - Fly the Autel on a grid with about **90 %** front and side overlap; thermal photos have little texture
-- **Power on 10 minutes early**, then run the shutter calibration (FFC). A cold camera read up to 30 °C too cold — Week 8's −8 °C parking lot
+- **Power on 10 minutes early**, then run the shutter calibration (FFC). A cold camera read up to 30 °C too cold — Week 9's −8 °C parking lot
 - Photo format **JPG + TIFF**: the `.irg` and `.TIFF` hold the temperatures, the colour JPG is only a picture
 - **Limit to say in the memo:** apparent temperature, not true temperature — shiny metal and glass lie
 
@@ -336,7 +336,7 @@ autel-ortho roof_flight roof_out --mosaic
 - Open `mosaic.tif` in QGIS, or work through the four example notebooks — 04 finds the hot spots and their area in m²
 
 <!--
-As of Nov 3 the GitHub repository is still private; it goes public before groups process their flights. If pip asks for a GitHub sign-in, it is not public yet: a TA runs it.
+As of November 2026 the GitHub repository was still private; it goes public before groups process their flights. If pip asks for a GitHub sign-in, it is not public yet: a TA runs it.
 examples/README.md in the repository has the install steps (venv or conda), where to put the flight folders, and troubleshooting.
 autel-ortho is ortho_frames.py's command: flat-ground placement from the drone's GPS (the .mrk) and gimbal angles, not photogrammetry. That is why the next question matters.
 -->
@@ -351,7 +351,7 @@ autel-ortho is ortho_frames.py's command: flat-ground placement from the drone's
 
 <!--
 Left is mosaic.tif; right is footprints.geojson, straight-down frames in blue, 45° frames in orange. Where they overlap, the straight-down frame wins.
-The same Carterville bridge approach as the Week 8 thermal question — there one frame, here the whole flight on the map.
+The same Carterville bridge approach as the Week 9 thermal question — there one frame, here the whole flight on the map.
 -->
 
 
@@ -494,9 +494,9 @@ Each limitation says what went wrong, how much it matters, and what would fix it
 
 ---
 
-## The presentation: 12 minutes + 5 of questions
+## The presentation: 5 minutes + 1 of questions
 
-- Both partners present. Slides due **Mon Dec 7**; present **Dec 8 or Dec 10**
+- Both partners present. Slides due and presentation date: **TBD**
 - **Lead with the answer** in the first minute, then show how you got it
 - Show your site, your products, your measurement, and what went wrong
 - Skip the history of drones and the software tour
@@ -505,12 +505,12 @@ Each limitation says what went wrong, how much it matters, and what would fix it
 
 ---
 
-## Thursday: proposal lab
+## Next: the proposal lab
 
 - Bring your partner, your idea and **two** candidate sites
 - Build the flight plan in the class planner; fill in the Mission Log
 - File the **LAANC** request with a TA; email any property owner **that day**
-- Proposal due **Thu Nov 5, 11:59 PM**, one PDF per group, with the KMZ and permissions
+- Proposal due date: **TBD**. One PDF per group, with the KMZ and permissions
 
 ---
 
@@ -518,4 +518,4 @@ Each limitation says what went wrong, how much it matters, and what would fix it
 
 # Before you leave today
 
-## Find a partner · pick two sites · sign up for a drone on a trip
+## Find a partner · pick two sites · sign up for a drone

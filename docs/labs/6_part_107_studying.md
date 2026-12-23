@@ -86,7 +86,7 @@ By completing this lab, students will:
    open in a second window with the legend (PDF page 13) beside the figure you are reading
 5. [AC 107-2A (PDF)](https://www.faa.gov/documentlibrary/media/Advisory_Circular/AC_107-2A.pdf){target="_blank"}
    and [14 CFR Part 107 on eCFR](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107){target="_blank"}
-6. The [Week 9 slides](../slides/week_09.html), for the figure questions worked in lecture
+6. The [Week 11 slides](../slides/week_09.html), for the figure questions worked in lecture
 7. Internet access, for the FAA websites and AviationWeather.gov
 
 ---
@@ -179,7 +179,7 @@ question is worked the same way; the steps are in
    choices will offer both.
 
 The four questions below are from the FAA's own public sample set, quoted word for word. None of
-them was worked in the Week 9 lecture, so the [slides](../slides/week_09.html) do not give these
+them was worked in the Week 11 lecture, so the [slides](../slides/week_09.html) do not give these
 away.
 
 #### The TA works this one aloud

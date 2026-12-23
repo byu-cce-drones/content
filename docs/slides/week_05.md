@@ -215,7 +215,7 @@ You measured the lot twice in QGIS and got the same number both times.
 
 ---
 
-## What to do Thursday
+## This week's lab
 
 You measure the same lot three ways. Each one's check is a **different** method.
 
@@ -225,4 +225,4 @@ You measure the same lot three ways. Each one's check is a **different** method.
 | Google Maps | How steadily you trace | The orthomosaic, or a tape |
 | Orthomosaic in QGIS | How carefully you trace | Taped stalls; surveyed points |
 
-Pace your calibration distance **three times** and bring your $\bar{x}$ and $\sigma$ to [Measurements and Methods](../labs/2_measurements_and_methods.md).
+Pace your calibration distance **three times** and bring your $\bar{x}$ and $\sigma$ to [Measurements and Methods](https://byu-cce-aerial-measurements.readthedocs.io/en/latest/labs/2_measurements_and_methods/).
