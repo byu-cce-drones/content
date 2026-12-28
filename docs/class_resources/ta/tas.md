@@ -17,7 +17,7 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 ## About the TAs
 
 ![brandan_w_ta_profile.jpg](images/brandan_w_ta_profile.jpg){width=100px}
-<br>**Brandan Williamson** - I'm the head TA for the class. I'm from Ripon, California. I'm a Senior here at BYU studying Civil Engineering and Computer Science. I also got married last year. This is my third year as a TA. I've helped develop the course. I'll be helping answer questions and grading assignments, and writing the free response for the exams. Feel free to message me during the evenings for help too.
+<br>**Brandan Williamson** - I'm the head TA for the class. I'm from Ripon, California. I'm a Senior here at BYU studying Civil Engineering and Computer Science. I've been married for 2 years. I've been a TA for 4 years, and this is my third semester as a TA for this class. I've helped develop the course. I'll be helping answer questions and grading assignments. Feel free to message me during the evenings for help too.
 							
 ![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
 <br>**Nathan Warner** - 
