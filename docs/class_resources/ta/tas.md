@@ -19,8 +19,8 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 ![brandan_w_ta_profile.jpg](images/brandan_w_ta_profile.jpg){width=100px}
 <br>**Brandan Williamson** - I'm the head TA for the class. I'm from Ripon, California. I'm a Senior here at BYU studying Civil Engineering and Computer Science. I've been married for 2 years. I've been a TA for 4 years, and this is my third semester as a TA for this class. I've helped develop the course. I'll be helping answer questions and grading assignments. Feel free to message me during the evenings for help too.
 							
-![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
-<br>**Nathan Warner** - 
+![nathan_w_ta_profile.jpg](images/nathan_w_ta_profile.jpg){width=100px}
+<br>**Nathan Warner** - Nathan is a Senior in Civil Engineering and graduates this semester. As a freshman, he assisted a research team exploring the implementation of drones with traffic incident management for UDOT. He's been a TA for this class for three semesters, but finally bought his first drone over Christmas break.
 
 ![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
 <br>**Davis Knoll** - 
