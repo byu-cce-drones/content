@@ -25,7 +25,7 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 ![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
 <br>**Davis Knoll** - 
 
-![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
+![connor_w_ta_profile.jpg](images/connor_w_ta_profile.jpg){width=100px}
 <br>**Connor Williams** - I'm from American Fork, Utah. I'm a 1st year Civil Engineering Graduate Student. My research focuses on using drones to collect socioeconomic data for Transportation modeling. This is my second semester as a TA for the Drone Class.
 
 ![emma_h_ta_profile.jpg](images/emma_h_ta_profile.jpg){width=100px}
