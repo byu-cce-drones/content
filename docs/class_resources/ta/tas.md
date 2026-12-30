@@ -26,7 +26,7 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 <br>**Davis Knoll** - 
 
 ![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
-<br>**Connor Williams** -
+<br>**Connor Williams** - I'm from American Fork, Utah. I'm a 1st year Civil Engineering Graduate Student. My research focuses on using drones to collect socioeconomic data for Transportation modeling. This is my second semester as a TA for the Drone Class.
 
 ![emma_h_ta_profile.jpg](images/emma_h_ta_profile.jpg){width=100px}
 <br>**Emma Hughes** - I am a junior studying Civil Engineering and took this course last semester! I currently work with drones on a research project here at BYU and helped with drone surveys at UDOT this past summer. When I am not on campus, you will find me outside playing sports, hiking, or paddleboarding. The best times to message me are 11-2pm and 3-6pm on MWFs but I will do my best to respond to messages outside of those times as well!
