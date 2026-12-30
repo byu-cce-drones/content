@@ -22,8 +22,8 @@ If you submit an assignment late, be sure to let the grading TA know so they’r
 ![nathan_w_ta_profile.jpg](images/nathan_w_ta_profile.jpg){width=100px}
 <br>**Nathan Warner** - Nathan is a Senior in Civil Engineering and graduates this semester. As a freshman, he assisted a research team exploring the implementation of drones with traffic incident management for UDOT. He's been a TA for this class for three semesters, but finally bought his first drone over Christmas break.
 
-![image_coming_soon.jpg](images/image_coming_soon.jpg){width=100px}
-<br>**Davis Knoll** - 
+![davis_k_ta_profile.jpg](images/davis_k_ta_profile.jpg){width=100px}
+<br>**Davis Knoll** - My name is Davis, I am from Corona in Southern California. I'm a junior in Civil Engineering. I own Knoll Geospatial and have been flying drones for over a decade. I enjoy talking about drones so never hesitate to shoot me a message when you have questions. I teach baseball lessons on Saturdays and I enjoy playing video games, especially with friends. Currently into RDR2. Best times to message me is any time before midnight on the weekdays.
 
 ![connor_w_ta_profile.jpg](images/connor_w_ta_profile.jpg){width=100px}
 <br>**Connor Williams** - I'm from American Fork, Utah. I'm a 1st year Civil Engineering Graduate Student. My research focuses on using drones to collect socioeconomic data for Transportation modeling. This is my second semester as a TA for the Drone Class.
